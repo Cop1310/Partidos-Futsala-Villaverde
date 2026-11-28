@@ -526,21 +526,6 @@
     },
     {
      "dg": 3,
-     "e": 4,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
-     "g": 2,
-     "gc": 18,
-     "gf": 21,
-     "id": "18949928",
-     "nombre": "Andres Segovia-Mostoles",
-     "nuestro": false,
-     "p": 1,
-     "pj": 7,
-     "pos": 5,
-     "pts": 10
-    },
-    {
-     "dg": 3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 3,
@@ -551,7 +536,7 @@
      "nuestro": true,
      "p": 2,
      "pj": 6,
-     "pos": 6,
+     "pos": 5,
      "pts": 10
     },
     {
@@ -566,8 +551,23 @@
      "nuestro": false,
      "p": 2,
      "pj": 6,
-     "pos": 7,
+     "pos": 6,
      "pts": 10
+    },
+    {
+     "dg": -3,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
+     "g": 3,
+     "gc": 16,
+     "gf": 13,
+     "id": "26884014",
+     "nombre": "Fuenlabrada Futbol Sala (FS) B",
+     "nuestro": false,
+     "p": 3,
+     "pj": 6,
+     "pos": 7,
+     "pts": 9
     },
     {
      "dg": 2,
@@ -585,19 +585,19 @@
      "pts": 9
     },
     {
-     "dg": -3,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-     "g": 3,
-     "gc": 16,
-     "gf": 13,
-     "id": "26884014",
-     "nombre": "Fuenlabrada Futbol Sala (FS) B",
+     "dg": 3,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
+     "g": 2,
+     "gc": 18,
+     "gf": 21,
+     "id": "18949928",
+     "nombre": "Andres Segovia-Mostoles",
      "nuestro": false,
-     "p": 3,
-     "pj": 6,
+     "p": 1,
+     "pj": 7,
      "pos": 9,
-     "pts": 9
+     "pts": 10
     },
     {
      "dg": -9,
@@ -675,7 +675,7 @@
      "pts": 0
     }
    ],
-   "jornada": 6,
+   "jornada": 7,
    "titulo": "Primera Juvenil FS Grupo 5"
   },
   "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
@@ -1329,47 +1329,47 @@
      "pts": 19
     },
     {
-     "dg": 20,
+     "dg": 24,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
-     "g": 3,
+     "g": 4,
      "gc": 16,
-     "gf": 36,
+     "gf": 40,
      "id": "18613589",
      "nombre": "Futsala Pinto-Escuela Patri Chamorro A",
      "nuestro": false,
      "p": 2,
-     "pj": 6,
+     "pj": 7,
      "pos": 3,
-     "pts": 10
+     "pts": 13
     },
     {
-     "dg": 6,
+     "dg": 10,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg",
-     "g": 3,
+     "g": 4,
      "gc": 18,
-     "gf": 24,
+     "gf": 28,
      "id": "24800380",
      "nombre": "Sport Latina-Em Aluche FS",
      "nuestro": false,
      "p": 2,
-     "pj": 5,
+     "pj": 6,
      "pos": 4,
-     "pts": 9
+     "pts": 12
     },
     {
-     "dg": -8,
+     "dg": -12,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
      "g": 2,
-     "gc": 25,
+     "gc": 29,
      "gf": 17,
      "id": "17149558",
      "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
      "nuestro": false,
-     "p": 2,
-     "pj": 5,
+     "p": 3,
+     "pj": 6,
      "pos": 5,
      "pts": 7
     },
@@ -1389,17 +1389,17 @@
      "pts": 6
     },
     {
-     "dg": -15,
+     "dg": -19,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
      "g": 1,
-     "gc": 36,
+     "gc": 40,
      "gf": 21,
      "id": "24706419",
      "nombre": "Club Arganda Futsal B",
      "nuestro": false,
-     "p": 4,
-     "pj": 5,
+     "p": 5,
+     "pj": 6,
      "pos": 7,
      "pts": 3
     },
@@ -1449,7 +1449,7 @@
      "pts": 1
     }
    ],
-   "jornada": 6,
+   "jornada": 7,
    "titulo": "Benjamín 1ª Fase FS Grupo 4"
   }
  },
@@ -6937,6 +6937,32 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155441_ALARO_FC.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-11-27",
+   "goles": [
+    {
+     "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
+     "jugador": "SANDRA RUAS CASADO",
+     "lado": "local",
+     "minuto": 8,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
+     "jugador": "NURIA GONZALEZ MAURA",
+     "lado": "local",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
+     "lado": "visitante",
+     "minuto": 25,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Femenino FS Grupo Único",
    "hora": "20:45",
    "jornada": 8,
@@ -6952,6 +6978,7 @@
     2,
     1
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas",
    "visitante": [
     "18694124",
@@ -8365,6 +8392,96 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012159060_escudo_CDRPaloma.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MARCOS ALONSO MARTIN",
+     "lado": "local",
+     "minuto": 5,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "ALONSO MERLO RUIZ",
+     "lado": "local",
+     "minuto": 8,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "ALEX FABRICIO FLORES HUAYLLAS",
+     "lado": "local",
+     "minuto": 11,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MATTEO JIMÉNEZ RACITI",
+     "lado": "local",
+     "minuto": 15,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "BRUNO MARRA DUQUE",
+     "lado": "local",
+     "minuto": 18,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MATTEO JIMÉNEZ RACITI",
+     "lado": "local",
+     "minuto": 18,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MIGUEL ARJONA IBAÑEZ",
+     "lado": "local",
+     "minuto": 20,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "BRUNO MARRA DUQUE",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MARCOS ALONSO MARTIN",
+     "lado": "local",
+     "minuto": 27,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING LA PALOMA",
+     "jugador": "MIGUEL ARJONA IBAÑEZ",
+     "lado": "local",
+     "minuto": 42,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "ISAAC HERNANDEZ ESCUDERO",
+     "lado": "visitante",
+     "minuto": 28,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
    "hora": "10:00",
    "jornada": 7,
@@ -8380,6 +8497,7 @@
     10,
     1
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas",
    "visitante": [
     "26731723",
