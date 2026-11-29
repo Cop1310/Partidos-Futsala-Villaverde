@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29 15:39",
+  "generado": "2026-11-29 18:26",
   "desde": "2026-11-28",
   "hasta": "2026-11-29",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n⚽ *(2º)* Racing la Paloma - *(9º)* *_Futsala Villaverde_*\n\n⏰ *11:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(12º)* Mostoles Sur FS (FS) - *(5º)* *_Futsala Villaverde B_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n⚽ *(14º)* Rivas Futsal-Youfirst Smart Finace - *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n⚽ *(10º)* Colme Futsal - *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A - *(2º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: P.M. San Blas\n⚽ *(10º)* Union Deportiva las Rozas Boadilla-Ast Tcnet - *(6º)* *_Futsala Villaverde A_*",
@@ -5449,8 +5449,92 @@
             3,
             2
           ],
-          "goles": [],
-          "tarjetas": []
+          "goles": [
+            {
+              "minuto": 20,
+              "jugador": "AYMAN BEN CHAKHTIR",
+              "equipo": "COLME FUTSAL",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 31,
+              "jugador": "AYMAN BEN CHAKHTIR",
+              "equipo": "COLME FUTSAL",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 33,
+              "jugador": "ANGEL MEGIA MUÑOZ",
+              "equipo": "COLME FUTSAL",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 11,
+              "jugador": "RAFAEL ALGABA DOMINGUEZ",
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 21,
+              "jugador": "JUAN FELIPE MAFLA RAMIREZ",
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
+          "tarjetas": [
+            {
+              "minuto": 20,
+              "jugador": "AYMAN BEN CHAKHTIR",
+              "equipo": "COLME FUTSAL",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 35,
+              "jugador": "ANGEL MEGIA MUÑOZ",
+              "equipo": "COLME FUTSAL",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 39,
+              "jugador": "SANTIAGO MUÑOZ GONZALEZ",
+              "equipo": "COLME FUTSAL",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 20,
+              "jugador": "RAFAEL ALGABA DOMINGUEZ",
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            },
+            {
+              "minuto": 30,
+              "jugador": "JAIRO JOSE PORTAS RUBIO",
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            },
+            {
+              "minuto": 31,
+              "jugador": "RAFAEL ALGABA DOMINGUEZ",
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "tipo": "roja",
+              "lado": "visitante"
+            }
+          ]
         },
         {
           "fecha": "2026-11-28",
@@ -7410,21 +7494,6 @@
         },
         {
           "pos": 4,
-          "id": "21431859",
-          "nombre": "Athletic Mostoles B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265535_Athletic_Mostoles.png",
-          "pj": 10,
-          "g": 6,
-          "e": 0,
-          "p": 4,
-          "gf": 48,
-          "gc": 43,
-          "dg": 5,
-          "pts": 18
-        },
-        {
-          "pos": 5,
           "id": "18728896",
           "nombre": "Fuenlabrada Futbol Sala A",
           "nuestro": false,
@@ -7435,6 +7504,21 @@
           "p": 2,
           "gf": 30,
           "gc": 25,
+          "dg": 5,
+          "pts": 18
+        },
+        {
+          "pos": 5,
+          "id": "21431859",
+          "nombre": "Athletic Mostoles B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265535_Athletic_Mostoles.png",
+          "pj": 10,
+          "g": 6,
+          "e": 0,
+          "p": 4,
+          "gf": 48,
+          "gc": 43,
           "dg": 5,
           "pts": 18
         },
@@ -7818,14 +7902,14 @@
           "nombre": "Futsala Pinto-Escuela Patri Chamorro A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
-          "pj": 10,
-          "g": 7,
+          "pj": 11,
+          "g": 8,
           "e": 1,
           "p": 2,
-          "gf": 51,
-          "gc": 42,
-          "dg": 9,
-          "pts": 22
+          "gf": 59,
+          "gc": 45,
+          "dg": 14,
+          "pts": 25
         },
         {
           "pos": 3,
@@ -7844,6 +7928,21 @@
         },
         {
           "pos": 4,
+          "id": "17148793",
+          "nombre": "Inter Futbol Sala-Jp Financial B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002986_Logo.jpg",
+          "pj": 10,
+          "g": 6,
+          "e": 2,
+          "p": 2,
+          "gf": 54,
+          "gc": 32,
+          "dg": 22,
+          "pts": 20
+        },
+        {
+          "pos": 5,
           "id": "17146979",
           "nombre": "Alcorcon F.S. B",
           "nuestro": false,
@@ -7858,22 +7957,22 @@
           "pts": 19
         },
         {
-          "pos": 5,
-          "id": "17148793",
-          "nombre": "Inter Futbol Sala-Jp Financial B",
+          "pos": 6,
+          "id": "18455408",
+          "nombre": "Pinar de San Jose-Alcorcon A",
           "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002986_Logo.jpg",
-          "pj": 9,
-          "g": 6,
-          "e": 1,
-          "p": 2,
-          "gf": 51,
-          "gc": 29,
-          "dg": 22,
-          "pts": 19
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
+          "pj": 10,
+          "g": 5,
+          "e": 2,
+          "p": 3,
+          "gf": 40,
+          "gc": 38,
+          "dg": 2,
+          "pts": 17
         },
         {
-          "pos": 6,
+          "pos": 7,
           "id": "18586496",
           "nombre": "Futsala Villaverde A",
           "nuestro": true,
@@ -7888,7 +7987,7 @@
           "pts": 16
         },
         {
-          "pos": 7,
+          "pos": 8,
           "id": "17145520",
           "nombre": "A.D.Escurialense",
           "nuestro": false,
@@ -7901,21 +8000,6 @@
           "gc": 57,
           "dg": -6,
           "pts": 16
-        },
-        {
-          "pos": 8,
-          "id": "18455408",
-          "nombre": "Pinar de San Jose-Alcorcon A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
-          "pj": 9,
-          "g": 4,
-          "e": 2,
-          "p": 3,
-          "gf": 35,
-          "gc": 36,
-          "dg": -1,
-          "pts": 14
         },
         {
           "pos": 9,
@@ -7968,14 +8052,14 @@
           "nombre": "E.F.S. Ciudad de Torrejon-Redpiso Torrejon A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003686_ciudad_de_torrejon.jpg",
-          "pj": 10,
+          "pj": 11,
           "g": 3,
-          "e": 1,
+          "e": 2,
           "p": 6,
-          "gf": 31,
-          "gc": 47,
+          "gf": 34,
+          "gc": 50,
           "dg": -16,
-          "pts": 10
+          "pts": 11
         },
         {
           "pos": 13,
@@ -7983,13 +8067,13 @@
           "nombre": "Dosa",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258150_ESC_C.D._DOSA__1_.png",
-          "pj": 10,
+          "pj": 11,
           "g": 3,
           "e": 0,
-          "p": 7,
-          "gf": 41,
-          "gc": 64,
-          "dg": -23,
+          "p": 8,
+          "gf": 43,
+          "gc": 69,
+          "dg": -26,
           "pts": 9
         },
         {
@@ -7998,13 +8082,13 @@
           "nombre": "Gredos San Diego las Suertes A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012174389_gsd_deportes_color_v.png",
-          "pj": 10,
+          "pj": 11,
           "g": 3,
           "e": 0,
-          "p": 7,
-          "gf": 32,
-          "gc": 58,
-          "dg": -26,
+          "p": 8,
+          "gf": 35,
+          "gc": 66,
+          "dg": -31,
           "pts": 9
         },
         {
@@ -8323,21 +8407,6 @@
         },
         {
           "pos": 5,
-          "id": "26750663",
-          "nombre": "Futbol Sala Parla (FS)",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000004293_PARLA.jpg",
-          "pj": 7,
-          "g": 3,
-          "e": 0,
-          "p": 4,
-          "gf": 35,
-          "gc": 31,
-          "dg": 4,
-          "pts": 9
-        },
-        {
-          "pos": 6,
           "id": "17155835",
           "nombre": "Sport Sala 12",
           "nuestro": false,
@@ -8352,19 +8421,34 @@
           "pts": 9
         },
         {
-          "pos": 7,
+          "pos": 6,
           "id": "27737683",
           "nombre": "Butarque Futsal-Hellotickets.Es",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269347_butarque_futsal.png",
-          "pj": 6,
-          "g": 2,
+          "pj": 7,
+          "g": 3,
           "e": 0,
           "p": 4,
-          "gf": 19,
-          "gc": 29,
-          "dg": -10,
-          "pts": 6
+          "gf": 22,
+          "gc": 31,
+          "dg": -9,
+          "pts": 9
+        },
+        {
+          "pos": 7,
+          "id": "26750663",
+          "nombre": "Futbol Sala Parla (FS)",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000004293_PARLA.jpg",
+          "pj": 7,
+          "g": 3,
+          "e": 0,
+          "p": 4,
+          "gf": 35,
+          "gc": 31,
+          "dg": 4,
+          "pts": 9
         },
         {
           "pos": 8,
@@ -8387,13 +8471,13 @@
           "nombre": "Las Aves FS",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269119_las_aves.jpg",
-          "pj": 6,
+          "pj": 7,
           "g": 1,
           "e": 0,
-          "p": 5,
-          "gf": 11,
-          "gc": 41,
-          "dg": -30,
+          "p": 6,
+          "gf": 13,
+          "gc": 44,
+          "dg": -31,
           "pts": 3
         },
         {
