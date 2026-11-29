@@ -234,19 +234,19 @@
      "pts": 29
     },
     {
-     "dg": 11,
+     "dg": 15,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
-     "g": 7,
-     "gc": 26,
-     "gf": 37,
+     "g": 8,
+     "gc": 28,
+     "gf": 43,
      "id": "21476533",
      "nombre": "Agrupacion Auto-Escuela Simancas-Dynavin A",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 2,
-     "pts": 21
+     "pts": 24
     },
     {
      "dg": 27,
@@ -324,17 +324,17 @@
      "pts": 15
     },
     {
-     "dg": -1,
+     "dg": -5,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
      "g": 4,
-     "gc": 35,
-     "gf": 34,
+     "gc": 41,
+     "gf": 36,
      "id": "19128829",
      "nombre": "Pinar de San Jose-Alcorcon A",
      "nuestro": false,
-     "p": 3,
-     "pj": 10,
+     "p": 4,
+     "pj": 11,
      "pos": 8,
      "pts": 15
     },
@@ -510,19 +510,19 @@
      "pts": 13
     },
     {
-     "dg": 3,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155588_ESCUDO_INTERSALA_NEW.png",
+     "dg": 0,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
      "g": 4,
-     "gc": 12,
-     "gf": 15,
-     "id": "22071510",
-     "nombre": "Intersala Mostoles",
+     "gc": 17,
+     "gf": 17,
+     "id": "19361375",
+     "nombre": "San Jose de Valderas-Valderas F.S. B",
      "nuestro": false,
      "p": 2,
-     "pj": 6,
+     "pj": 7,
      "pos": 4,
-     "pts": 12
+     "pts": 13
     },
     {
      "dg": 4,
@@ -540,6 +540,36 @@
      "pts": 12
     },
     {
+     "dg": 2,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155588_ESCUDO_INTERSALA_NEW.png",
+     "g": 4,
+     "gc": 14,
+     "gf": 16,
+     "id": "22071510",
+     "nombre": "Intersala Mostoles",
+     "nuestro": false,
+     "p": 3,
+     "pj": 7,
+     "pos": 6,
+     "pts": 12
+    },
+    {
+     "dg": 0,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
+     "g": 4,
+     "gc": 16,
+     "gf": 16,
+     "id": "26884014",
+     "nombre": "Fuenlabrada Futbol Sala (FS) B",
+     "nuestro": false,
+     "p": 3,
+     "pj": 7,
+     "pos": 7,
+     "pts": 12
+    },
+    {
      "dg": 3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
@@ -551,38 +581,8 @@
      "nuestro": true,
      "p": 2,
      "pj": 6,
-     "pos": 6,
-     "pts": 10
-    },
-    {
-     "dg": -1,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
-     "g": 3,
-     "gc": 16,
-     "gf": 15,
-     "id": "19361375",
-     "nombre": "San Jose de Valderas-Valderas F.S. B",
-     "nuestro": false,
-     "p": 2,
-     "pj": 6,
-     "pos": 7,
-     "pts": 10
-    },
-    {
-     "dg": -3,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-     "g": 3,
-     "gc": 16,
-     "gf": 13,
-     "id": "26884014",
-     "nombre": "Fuenlabrada Futbol Sala (FS) B",
-     "nuestro": false,
-     "p": 3,
-     "pj": 6,
      "pos": 8,
-     "pts": 9
+     "pts": 10
     },
     {
      "dg": 3,
@@ -600,17 +600,17 @@
      "pts": 10
     },
     {
-     "dg": -9,
+     "dg": -12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002362_escudo2_3.jpg",
      "g": 2,
-     "gc": 16,
+     "gc": 19,
      "gf": 7,
      "id": "27296547",
      "nombre": "Oroquieta-Espinillo B",
      "nuestro": false,
-     "p": 4,
-     "pj": 6,
+     "p": 5,
+     "pj": 7,
      "pos": 10,
      "pts": 6
     },
@@ -726,34 +726,34 @@
      "pts": 22
     },
     {
-     "dg": 10,
+     "dg": 5,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265535_Athletic_Mostoles.png",
      "g": 6,
-     "gc": 37,
-     "gf": 47,
+     "gc": 43,
+     "gf": 48,
      "id": "21431859",
      "nombre": "Athletic Mostoles B",
      "nuestro": false,
-     "p": 3,
-     "pj": 9,
+     "p": 4,
+     "pj": 10,
      "pos": 4,
      "pts": 18
     },
     {
-     "dg": 0,
+     "dg": 5,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-     "g": 4,
-     "gc": 24,
-     "gf": 24,
+     "g": 5,
+     "gc": 25,
+     "gf": 30,
      "id": "18728896",
      "nombre": "Fuenlabrada Futbol Sala A",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 5,
-     "pts": 15
+     "pts": 18
     },
     {
      "dg": 3,
@@ -831,6 +831,21 @@
      "pts": 10
     },
     {
+     "dg": -6,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014263027_8370_sporting_las_aguilas.png",
+     "g": 2,
+     "gc": 44,
+     "gf": 38,
+     "id": "17156293",
+     "nombre": "Sporting las Aguilas de Madrid-Mercado las Aguilas B",
+     "nuestro": false,
+     "p": 6,
+     "pj": 10,
+     "pos": 11,
+     "pts": 8
+    },
+    {
      "dg": -8,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
@@ -842,22 +857,22 @@
      "nuestro": false,
      "p": 4,
      "pj": 9,
-     "pos": 11,
+     "pos": 12,
      "pts": 7
     },
     {
-     "dg": -13,
+     "dg": -18,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012153384_Escudo_Color__14_.png",
      "g": 1,
-     "gc": 50,
-     "gf": 37,
+     "gc": 60,
+     "gf": 42,
      "id": "21445298",
      "nombre": "Andel-Centro Educativo",
      "nuestro": false,
-     "p": 5,
-     "pj": 9,
-     "pos": 12,
+     "p": 6,
+     "pj": 10,
+     "pos": 13,
      "pts": 6
     },
     {
@@ -872,21 +887,6 @@
      "nuestro": false,
      "p": 6,
      "pj": 9,
-     "pos": 13,
-     "pts": 5
-    },
-    {
-     "dg": -11,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014263027_8370_sporting_las_aguilas.png",
-     "g": 1,
-     "gc": 39,
-     "gf": 28,
-     "id": "17156293",
-     "nombre": "Sporting las Aguilas de Madrid-Mercado las Aguilas B",
-     "nuestro": false,
-     "p": 6,
-     "pj": 9,
      "pos": 14,
      "pts": 5
     }
@@ -897,19 +897,19 @@
   "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas": {
    "filas": [
     {
-     "dg": 52,
+     "dg": 60,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156607_Club_Deportivo_El_Valle_2022_4x.png",
-     "g": 10,
-     "gc": 22,
-     "gf": 74,
+     "g": 11,
+     "gc": 25,
+     "gf": 85,
      "id": "18346138",
      "nombre": "El Valle A",
      "nuestro": false,
      "p": 0,
-     "pj": 10,
+     "pj": 11,
      "pos": 1,
-     "pts": 30
+     "pts": 33
     },
     {
      "dg": 9,
@@ -927,6 +927,21 @@
      "pts": 22
     },
     {
+     "dg": 9,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
+     "g": 7,
+     "gc": 44,
+     "gf": 53,
+     "id": "17149302",
+     "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
+     "nuestro": false,
+     "p": 4,
+     "pj": 11,
+     "pos": 3,
+     "pts": 21
+    },
+    {
      "dg": 24,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
@@ -938,7 +953,7 @@
      "nuestro": false,
      "p": 3,
      "pj": 10,
-     "pos": 3,
+     "pos": 4,
      "pts": 19
     },
     {
@@ -953,23 +968,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 4,
-     "pts": 19
-    },
-    {
-     "dg": 7,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
-     "g": 6,
-     "gc": 42,
-     "gf": 49,
-     "id": "17149302",
-     "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
-     "nuestro": false,
-     "p": 4,
-     "pj": 10,
      "pos": 5,
-     "pts": 18
+     "pts": 19
     },
     {
      "dg": 11,
@@ -1107,32 +1107,32 @@
      "pts": 9
     },
     {
-     "dg": -17,
+     "dg": -25,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267064_LOPE_DE_VEGA.png",
      "g": 2,
-     "gc": 66,
-     "gf": 49,
+     "gc": 77,
+     "gf": 52,
      "id": "22413229",
      "nombre": "Lope de Vega A",
      "nuestro": false,
-     "p": 7,
-     "pj": 10,
+     "p": 8,
+     "pj": 11,
      "pos": 15,
      "pts": 7
     },
     {
-     "dg": -28,
+     "dg": -30,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
      "g": 1,
-     "gc": 56,
-     "gf": 28,
+     "gc": 60,
+     "gf": 30,
      "id": "18378932",
      "nombre": "Club Arganda Futsal A",
      "nuestro": false,
-     "p": 9,
-     "pj": 10,
+     "p": 10,
+     "pj": 11,
      "pos": 16,
      "pts": 3
     }
@@ -1173,6 +1173,21 @@
      "pts": 18
     },
     {
+     "dg": 8,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
+     "g": 5,
+     "gc": 16,
+     "gf": 24,
+     "id": "27509906",
+     "nombre": "Colegio Abaco (FS) B",
+     "nuestro": false,
+     "p": 2,
+     "pj": 7,
+     "pos": 3,
+     "pts": 15
+    },
+    {
      "dg": 10,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
@@ -1184,23 +1199,8 @@
      "nuestro": true,
      "p": 2,
      "pj": 7,
-     "pos": 3,
-     "pts": 15
-    },
-    {
-     "dg": -1,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
-     "g": 4,
-     "gc": 16,
-     "gf": 15,
-     "id": "27509906",
-     "nombre": "Colegio Abaco (FS) B",
-     "nuestro": false,
-     "p": 2,
-     "pj": 6,
      "pos": 4,
-     "pts": 12
+     "pts": 15
     },
     {
      "dg": 4,
@@ -1278,17 +1278,17 @@
      "pts": 3
     },
     {
-     "dg": -43,
+     "dg": -52,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011747038_Imagen_1.png",
      "g": 0,
-     "gc": 51,
+     "gc": 60,
      "gf": 8,
      "id": "26735448",
      "nombre": "Aquila (FS)",
      "nuestro": false,
-     "p": 6,
-     "pj": 6,
+     "p": 7,
+     "pj": 7,
      "pos": 10,
      "pts": 0
     }
@@ -1389,18 +1389,33 @@
      "pts": 6
     },
     {
-     "dg": -21,
+     "dg": -30,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
+     "g": 1,
+     "gc": 54,
+     "gf": 24,
+     "id": "27509809",
+     "nombre": "Colegio Abaco (FS) A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 7,
+     "pos": 7,
+     "pts": 4
+    },
+    {
+     "dg": -23,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156607_Club_Deportivo_El_Valle_2022_4x.png",
      "g": 1,
-     "gc": 37,
-     "gf": 16,
+     "gc": 46,
+     "gf": 23,
      "id": "26745921",
      "nombre": "El Valle (FS) C",
      "nuestro": false,
-     "p": 3,
-     "pj": 4,
-     "pos": 7,
+     "p": 4,
+     "pj": 5,
+     "pos": 8,
      "pts": 3
     },
     {
@@ -1415,7 +1430,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 6,
-     "pos": 8,
+     "pos": 9,
      "pts": 3
     },
     {
@@ -1430,23 +1445,8 @@
      "nuestro": true,
      "p": 3,
      "pj": 4,
-     "pos": 9,
-     "pts": 3
-    },
-    {
-     "dg": -32,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
-     "g": 0,
-     "gc": 47,
-     "gf": 15,
-     "id": "27509809",
-     "nombre": "Colegio Abaco (FS) A",
-     "nuestro": false,
-     "p": 5,
-     "pj": 6,
      "pos": 10,
-     "pts": 1
+     "pts": 3
     }
    ],
    "jornada": 7,
@@ -9264,7 +9264,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-11-28",
    "grupo": "Primera Juvenil FS Grupo 5",
-   "hora": "11:00",
+   "hora": "11:15",
    "jornada": 7,
    "local": [
     "26752417",
