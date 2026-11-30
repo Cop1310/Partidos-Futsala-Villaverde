@@ -1,13 +1,18 @@
 {
-  "generado": "2026-11-29 18:26",
-  "desde": "2026-11-28",
-  "hasta": "2026-11-29",
-  "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n⚽ *(2º)* Racing la Paloma - *(9º)* *_Futsala Villaverde_*\n\n⏰ *11:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(12º)* Mostoles Sur FS (FS) - *(5º)* *_Futsala Villaverde B_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n⚽ *(14º)* Rivas Futsal-Youfirst Smart Finace - *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n⚽ *(10º)* Colme Futsal - *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A - *(2º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: P.M. San Blas\n⚽ *(10º)* Union Deportiva las Rozas Boadilla-Ast Tcnet - *(6º)* *_Futsala Villaverde A_*",
+  "generado": "2026-11-30 02:07",
+  "desde": "2026-12-05",
+  "hasta": "2026-12-06",
+  "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *MARTES 01/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(5º)* *_Futsala Villaverde A_* - *(8º)* Paraiso Sagrados Corazones A",
   "resultados_desde": "2026-11-28",
   "resultados_hasta": "2026-11-29",
   "resultados": "━━━━━━━━━━━━━━━━\n📅 *VIERNES 27/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:45h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 8_\n📍 Pabellón: Col. San Pedro Apostol\n🔴 *(10º)* Alaro Deportiva A 2 - 1 *(3º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n🔴 *(2º)* Racing la Paloma 10 - 1 *(9º)* *_Futsala Villaverde_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n🔴 *(14º)* Rivas Futsal-Youfirst Smart Finace 7 - 5 *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n🔴 *(10º)* Colme Futsal 3 - 2 *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n🔴 *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A 17 - 0 *(2º)* *_Futsala Villaverde_*",
   "sin_partido": [
-    "Primera División Autonómica Femenino FS Grupo Único"
+    "Alevín 1ª Fase FS Grupo 4",
+    "Benjamín 1ª Fase FS Grupo 4",
+    "Primera División Autonómica Aficionado FS Grupo 1",
+    "Primera División Autonómica Femenino FS Grupo Único",
+    "Primera Juvenil FS Grupo 5",
+    "Tercera División FS Grupo 3"
   ],
   "sin_calendario": [],
   "errores": [],
@@ -64,7 +69,7 @@
     },
     {
       "sabado": "2026-11-28",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n⚽ *(2º)* Racing la Paloma - *(9º)* *_Futsala Villaverde_*\n\n⏰ *11:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(12º)* Mostoles Sur FS (FS) - *(5º)* *_Futsala Villaverde B_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n⚽ *(14º)* Rivas Futsal-Youfirst Smart Finace - *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n⚽ *(10º)* Colme Futsal - *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A - *(2º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: P.M. San Blas\n⚽ *(10º)* Union Deportiva las Rozas Boadilla-Ast Tcnet - *(6º)* *_Futsala Villaverde A_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *MARTES 24/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:30h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 5_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(9º)* *_Futsala Villaverde B_* - *(7º)* Futsal Pinto-Grupo Egido\n\n━━━━━━━━━━━━━━━━\n📅 *VIERNES 27/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:45h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 8_\n📍 Pabellón: Col. San Pedro Apostol\n⚽ *(10º)* Alaro Deportiva A - *(3º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n⚽ *(2º)* Racing la Paloma - *(9º)* *_Futsala Villaverde_*\n\n⏰ *11:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(12º)* Mostoles Sur FS (FS) - *(5º)* *_Futsala Villaverde B_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n⚽ *(14º)* Rivas Futsal-Youfirst Smart Finace - *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n⚽ *(10º)* Colme Futsal - *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n⚽ *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A - *(2º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 29/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: P.M. San Blas\n⚽ *(10º)* Union Deportiva las Rozas Boadilla-Ast Tcnet - *(6º)* *_Futsala Villaverde A_*",
       "resultados": "━━━━━━━━━━━━━━━━\n📅 *VIERNES 27/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *20:45h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 8_\n📍 Pabellón: Col. San Pedro Apostol\n🔴 *(10º)* Alaro Deportiva A 2 - 1 *(3º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Col. Nuestra Señora de la Paloma.\n🔴 *(2º)* Racing la Paloma 10 - 1 *(9º)* *_Futsala Villaverde_*\n\n⏰ *17:00h* - Tercera División FS Grupo 3\n📌 _Jornada 11_\n📍 Pabellón: Rivas - Polid. Parque Sureste\n🔴 *(14º)* Rivas Futsal-Youfirst Smart Finace 7 - 5 *(9º)* *_Futsala Villaverde A_*\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 10_\n📍 Pabellón: Colmenarejo - P.M. Principe de Asturias\n🔴 *(10º)* Colme Futsal 3 - 2 *(7º)* *_Futsala Villaverde B_*\n\n⏰ *19:30h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 7_\n📍 Pabellón: Mostoles - Colegio Villa de Mostoles\n🔴 *(1º)* Mrb F.S. Mostoles-Ciudad de Mostoles A 17 - 0 *(2º)* *_Futsala Villaverde_*"
     },
     {
@@ -74,7 +79,7 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *17:30h* - Tercera División FS Grupo 3\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde A_* - Sporting Morata F.S. A\n\n⏰ *19:30h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde B_* - Intersala Mostoles\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde_* - Alcorcon F.S. A\n\n⏰ *11:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde_* - F.S. Diagonal A\n\n⏰ *12:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde A_* - Inter Futbol Sala-Jp Financial B\n\n⏰ *14:30h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde_* - Cfs Artilleros Moratalaz\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ San Jose de Valderas-Valderas F.S. A - *_Futsala Villaverde B_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *17:30h* - Tercera División FS Grupo 3\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(10º)* *_Futsala Villaverde A_* - *(6º)* Sporting Morata F.S. A\n\n⏰ *19:30h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(8º)* *_Futsala Villaverde B_* - *(6º)* Intersala Mostoles\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(10º)* *_Futsala Villaverde_* - *(1º)* Alcorcon F.S. A\n\n⏰ *11:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(2º)* F.S. Diagonal A\n\n⏰ *12:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(7º)* *_Futsala Villaverde A_* - *(5º)* Inter Futbol Sala-Jp Financial B\n\n⏰ *14:30h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(14º)* Cfs Artilleros Moratalaz\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ *(2º)* San Jose de Valderas-Valderas F.S. A - *(9º)* *_Futsala Villaverde B_*",
       "resultados": ""
     },
     {
@@ -5110,28 +5115,28 @@
           ],
           "goles": [
             {
-              "minuto": 8,
+              "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
               "jugador": "SANDRA RUAS CASADO",
-              "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
+              "lado": "local",
+              "minuto": 8,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 38,
+              "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
               "jugador": "NURIA GONZALEZ MAURA",
-              "equipo": "C.D.E. ALARO DEPORTIVA 'A'",
+              "lado": "local",
+              "minuto": 38,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 25,
-              "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
               "equipo": "FUTSALA VILLAVERDE",
+              "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
+              "lado": "visitante",
+              "minuto": 25,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": []
@@ -5150,92 +5155,92 @@
           ],
           "goles": [
             {
+              "equipo": "RACING LA PALOMA",
+              "jugador": "MARCOS ALONSO MARTIN",
+              "lado": "local",
               "minuto": 5,
-              "jugador": "MARCOS ALONSO MARTIN",
-              "equipo": "RACING LA PALOMA",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 8,
+              "equipo": "RACING LA PALOMA",
               "jugador": "ALONSO MERLO RUIZ",
-              "equipo": "RACING LA PALOMA",
+              "lado": "local",
+              "minuto": 8,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 11,
+              "equipo": "RACING LA PALOMA",
               "jugador": "ALEX FABRICIO FLORES HUAYLLAS",
-              "equipo": "RACING LA PALOMA",
+              "lado": "local",
+              "minuto": 11,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "RACING LA PALOMA",
+              "jugador": "MATTEO JIMÉNEZ RACITI",
+              "lado": "local",
               "minuto": 15,
-              "jugador": "MATTEO JIMÉNEZ RACITI",
-              "equipo": "RACING LA PALOMA",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 18,
+              "equipo": "RACING LA PALOMA",
               "jugador": "BRUNO MARRA DUQUE",
-              "equipo": "RACING LA PALOMA",
-              "penalti": false,
-              "propia": false,
-              "lado": "local"
-            },
-            {
+              "lado": "local",
               "minuto": 18,
-              "jugador": "MATTEO JIMÉNEZ RACITI",
-              "equipo": "RACING LA PALOMA",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "RACING LA PALOMA",
+              "jugador": "MATTEO JIMÉNEZ RACITI",
+              "lado": "local",
+              "minuto": 18,
+              "penalti": false,
+              "propia": false
+            },
+            {
+              "equipo": "RACING LA PALOMA",
+              "jugador": "MIGUEL ARJONA IBAÑEZ",
+              "lado": "local",
               "minuto": 20,
-              "jugador": "MIGUEL ARJONA IBAÑEZ",
-              "equipo": "RACING LA PALOMA",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 23,
+              "equipo": "RACING LA PALOMA",
               "jugador": "BRUNO MARRA DUQUE",
-              "equipo": "RACING LA PALOMA",
+              "lado": "local",
+              "minuto": 23,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 27,
+              "equipo": "RACING LA PALOMA",
               "jugador": "MARCOS ALONSO MARTIN",
-              "equipo": "RACING LA PALOMA",
+              "lado": "local",
+              "minuto": 27,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 42,
+              "equipo": "RACING LA PALOMA",
               "jugador": "MIGUEL ARJONA IBAÑEZ",
-              "equipo": "RACING LA PALOMA",
+              "lado": "local",
+              "minuto": 42,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 28,
-              "jugador": "ISAAC HERNANDEZ ESCUDERO",
               "equipo": "FUTSALA VILLAVERDE",
+              "jugador": "ISAAC HERNANDEZ ESCUDERO",
+              "lado": "visitante",
+              "minuto": 28,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": []
@@ -5254,186 +5259,186 @@
           ],
           "goles": [
             {
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "jugador": "DAVID HERNANDEZ MONTALVO",
+              "lado": "local",
               "minuto": 14,
-              "jugador": "DAVID HERNANDEZ MONTALVO",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 17,
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "jugador": "SAMUEL MUÑOZ CASTILLA",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "lado": "local",
+              "minuto": 17,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "jugador": "DAVID HERNANDEZ MONTALVO",
+              "lado": "local",
               "minuto": 18,
-              "jugador": "DAVID HERNANDEZ MONTALVO",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "jugador": "DAVID HERNANDEZ MONTALVO",
+              "lado": "local",
               "minuto": 19,
-              "jugador": "DAVID HERNANDEZ MONTALVO",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 27,
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "jugador": "AIMAR GARCIA JIMENEZ",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "lado": "local",
+              "minuto": 27,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "jugador": "DAVID HERNANDEZ MONTALVO",
+              "lado": "local",
               "minuto": 34,
-              "jugador": "DAVID HERNANDEZ MONTALVO",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
+              "jugador": "DAVID HERNANDEZ MONTALVO",
+              "lado": "local",
               "minuto": 40,
-              "jugador": "DAVID HERNANDEZ MONTALVO",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 2,
+              "equipo": "FUTSALA VILLAVERDE 'A'",
               "jugador": "GONZALO ORTIZ PEÑA",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "lado": "visitante",
+              "minuto": 2,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 9,
+              "equipo": "FUTSALA VILLAVERDE 'A'",
               "jugador": "ALVARO TIAGO COSTA FERREIRA",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "lado": "visitante",
+              "minuto": 9,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "ALVARO LORENZO FERNANDEZ",
+              "lado": "visitante",
               "minuto": 18,
-              "jugador": "ALVARO LORENZO FERNANDEZ",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 19,
+              "equipo": "FUTSALA VILLAVERDE 'A'",
               "jugador": "GUILLERMO CHIMENO OTERO",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "lado": "visitante",
+              "minuto": 19,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 37,
-              "jugador": "ALVARO LORENZO FERNANDEZ",
               "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "ALVARO LORENZO FERNANDEZ",
+              "lado": "visitante",
+              "minuto": 37,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 8,
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "jugador": "ALEJANDRO BENITO RODRIGUEZ",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-              "tipo": "roja",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 8,
+              "tipo": "roja"
             },
             {
-              "minuto": 17,
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "jugador": "CRISTIAN BERNARDEZ YEGUAS",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 17,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 999,
+              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
               "jugador": "DANIEL FERNANDEZ - CALVILLO MARTIN",
-              "equipo": "CD RIVAS FUTSAL - YOUFIRST SMART FINACE",
-              "tipo": "roja",
-              "lado": "local"
-            },
-            {
-              "minuto": 16,
-              "jugador": "GUILLERMO CHIMENO OTERO",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 16,
-              "jugador": "KRYSTIAN fraczyk",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 19,
-              "jugador": "ALVARO LORENZO FERNANDEZ",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 26,
-              "jugador": "JOSE CEBRIAN ROMERO",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 30,
-              "jugador": "ALVARO TIAGO COSTA FERREIRA",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 30,
-              "jugador": "IVAN JOSE ATERIDO JIMENEZ",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 38,
-              "jugador": "JORGE SALAZAR LOPEZ",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 39,
-              "jugador": "KRYSTIAN fraczyk",
-              "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "roja",
-              "lado": "visitante"
-            },
-            {
+              "lado": "local",
               "minuto": 999,
-              "jugador": "GUILLERMO CHIMENO OTERO",
+              "tipo": "roja"
+            },
+            {
               "equipo": "FUTSALA VILLAVERDE 'A'",
-              "tipo": "roja",
-              "lado": "visitante"
+              "jugador": "GUILLERMO CHIMENO OTERO",
+              "lado": "visitante",
+              "minuto": 16,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "KRYSTIAN fraczyk",
+              "lado": "visitante",
+              "minuto": 16,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "ALVARO LORENZO FERNANDEZ",
+              "lado": "visitante",
+              "minuto": 19,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "JOSE CEBRIAN ROMERO",
+              "lado": "visitante",
+              "minuto": 26,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "ALVARO TIAGO COSTA FERREIRA",
+              "lado": "visitante",
+              "minuto": 30,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "IVAN JOSE ATERIDO JIMENEZ",
+              "lado": "visitante",
+              "minuto": 30,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "JORGE SALAZAR LOPEZ",
+              "lado": "visitante",
+              "minuto": 38,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "KRYSTIAN fraczyk",
+              "lado": "visitante",
+              "minuto": 39,
+              "tipo": "roja"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "jugador": "GUILLERMO CHIMENO OTERO",
+              "lado": "visitante",
+              "minuto": 999,
+              "tipo": "roja"
             }
           ]
         },
@@ -5451,88 +5456,88 @@
           ],
           "goles": [
             {
+              "equipo": "COLME FUTSAL",
+              "jugador": "AYMAN BEN CHAKHTIR",
+              "lado": "local",
               "minuto": 20,
-              "jugador": "AYMAN BEN CHAKHTIR",
-              "equipo": "COLME FUTSAL",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "COLME FUTSAL",
+              "jugador": "AYMAN BEN CHAKHTIR",
+              "lado": "local",
               "minuto": 31,
-              "jugador": "AYMAN BEN CHAKHTIR",
-              "equipo": "COLME FUTSAL",
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 33,
+              "equipo": "COLME FUTSAL",
               "jugador": "ANGEL MEGIA MUÑOZ",
-              "equipo": "COLME FUTSAL",
+              "lado": "local",
+              "minuto": 33,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 11,
+              "equipo": "FUTSALA VILLAVERDE 'B'",
               "jugador": "RAFAEL ALGABA DOMINGUEZ",
-              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "lado": "visitante",
+              "minuto": 11,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 21,
-              "jugador": "JUAN FELIPE MAFLA RAMIREZ",
               "equipo": "FUTSALA VILLAVERDE 'B'",
+              "jugador": "JUAN FELIPE MAFLA RAMIREZ",
+              "lado": "visitante",
+              "minuto": 21,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 20,
+              "equipo": "COLME FUTSAL",
               "jugador": "AYMAN BEN CHAKHTIR",
-              "equipo": "COLME FUTSAL",
-              "tipo": "amarilla",
-              "lado": "local"
-            },
-            {
-              "minuto": 35,
-              "jugador": "ANGEL MEGIA MUÑOZ",
-              "equipo": "COLME FUTSAL",
-              "tipo": "amarilla",
-              "lado": "local"
-            },
-            {
-              "minuto": 39,
-              "jugador": "SANTIAGO MUÑOZ GONZALEZ",
-              "equipo": "COLME FUTSAL",
-              "tipo": "amarilla",
-              "lado": "local"
-            },
-            {
+              "lado": "local",
               "minuto": 20,
-              "jugador": "RAFAEL ALGABA DOMINGUEZ",
-              "equipo": "FUTSALA VILLAVERDE 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "tipo": "amarilla"
             },
             {
-              "minuto": 30,
+              "equipo": "COLME FUTSAL",
+              "jugador": "ANGEL MEGIA MUÑOZ",
+              "lado": "local",
+              "minuto": 35,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "COLME FUTSAL",
+              "jugador": "SANTIAGO MUÑOZ GONZALEZ",
+              "lado": "local",
+              "minuto": 39,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'B'",
+              "jugador": "RAFAEL ALGABA DOMINGUEZ",
+              "lado": "visitante",
+              "minuto": 20,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "FUTSALA VILLAVERDE 'B'",
               "jugador": "JAIRO JOSE PORTAS RUBIO",
-              "equipo": "FUTSALA VILLAVERDE 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 30,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 31,
-              "jugador": "RAFAEL ALGABA DOMINGUEZ",
               "equipo": "FUTSALA VILLAVERDE 'B'",
-              "tipo": "roja",
-              "lado": "visitante"
+              "jugador": "RAFAEL ALGABA DOMINGUEZ",
+              "lado": "visitante",
+              "minuto": 31,
+              "tipo": "roja"
             }
           ]
         },
@@ -5548,7 +5553,144 @@
             17,
             0
           ],
-          "goles": [],
+          "goles": [
+            {
+              "minuto": 1,
+              "jugador": "IAN AUGUSTO HERNÁNDEZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 4,
+              "jugador": "ISAC SANCHEZ PEREZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 5,
+              "jugador": "IAN AUGUSTO HERNÁNDEZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 8,
+              "jugador": "HUGO PEREZ GARCIA",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 10,
+              "jugador": "RUBEN AROCA ADAME",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 11,
+              "jugador": "ERIK ZARDAIN GONZALEZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 21,
+              "jugador": "MARCOS MAROTO CORDERO",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 24,
+              "jugador": "EIDAN GUTIERREZ CASTIBLANQUE",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 26,
+              "jugador": "ERIK ZARDAIN GONZALEZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 31,
+              "jugador": "MARCOS MAROTO CORDERO",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 34,
+              "jugador": "ISAC SANCHEZ PEREZ",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 35,
+              "jugador": "EIDAN GUTIERREZ CASTIBLANQUE",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 40,
+              "jugador": "RUBEN AROCA ADAME",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 43,
+              "jugador": "RUBEN AROCA ADAME",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 45,
+              "jugador": "RUBEN AROCA ADAME",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 47,
+              "jugador": "EIDAN GUTIERREZ CASTIBLANQUE",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 48,
+              "jugador": "MARCOS MARTIN VARGAS",
+              "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            }
+          ],
           "tarjetas": []
         }
       ]
@@ -6137,6 +6279,24 @@
     {
       "sabado": "2026-11-28",
       "partidos": [
+        {
+          "fecha": "2026-11-24",
+          "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
+          "jornada": 5,
+          "local": "Futsala Villaverde B",
+          "visitante": "Futsal Pinto-Grupo Egido",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265540_futsal_pinto.png"
+        },
+        {
+          "fecha": "2026-11-27",
+          "grupo": "Primera División Autonómica Femenino FS Grupo Único",
+          "jornada": 8,
+          "local": "Alaro Deportiva A",
+          "visitante": "Futsala Villaverde",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155441_ALARO_FC.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
+        },
         {
           "fecha": "2026-11-28",
           "grupo": "Benjamín 1ª Fase FS Grupo 4",
@@ -7236,32 +7396,47 @@
           "nombre": "Atletico Trabenco Zarzaquemada A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
-          "pj": 10,
-          "g": 6,
+          "pj": 11,
+          "g": 7,
           "e": 1,
           "p": 3,
-          "gf": 56,
-          "gc": 29,
-          "dg": 27,
-          "pts": 19
+          "gf": 61,
+          "gc": 33,
+          "dg": 28,
+          "pts": 22
         },
         {
           "pos": 4,
+          "id": "18728976",
+          "nombre": "Andres Segovia-Mostoles A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
+          "pj": 11,
+          "g": 5,
+          "e": 3,
+          "p": 3,
+          "gf": 39,
+          "gc": 35,
+          "dg": 4,
+          "pts": 18
+        },
+        {
+          "pos": 5,
           "id": "17146426",
           "nombre": "Casco Antiguo Carabanchel A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014271119_casco_antiguo.png",
-          "pj": 10,
+          "pj": 11,
           "g": 5,
           "e": 2,
-          "p": 3,
-          "gf": 34,
-          "gc": 33,
-          "dg": 1,
+          "p": 4,
+          "gf": 37,
+          "gc": 41,
+          "dg": -4,
           "pts": 17
         },
         {
-          "pos": 5,
+          "pos": 6,
           "id": "18310655",
           "nombre": "Sporting Morata F.S. A",
           "nuestro": false,
@@ -7276,37 +7451,7 @@
           "pts": 16
         },
         {
-          "pos": 6,
-          "id": "17210303",
-          "nombre": "C.F.S. Eurosiris-Bingo las Vegas A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011972491_eurosiris.png",
-          "pj": 10,
-          "g": 4,
-          "e": 3,
-          "p": 3,
-          "gf": 35,
-          "gc": 29,
-          "dg": 6,
-          "pts": 15
-        },
-        {
           "pos": 7,
-          "id": "18728976",
-          "nombre": "Andres Segovia-Mostoles A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
-          "pj": 10,
-          "g": 4,
-          "e": 3,
-          "p": 3,
-          "gf": 38,
-          "gc": 35,
-          "dg": 3,
-          "pts": 15
-        },
-        {
-          "pos": 8,
           "id": "19128829",
           "nombre": "Pinar de San Jose-Alcorcon A",
           "nuestro": false,
@@ -7318,6 +7463,21 @@
           "gf": 36,
           "gc": 41,
           "dg": -5,
+          "pts": 15
+        },
+        {
+          "pos": 8,
+          "id": "17210303",
+          "nombre": "C.F.S. Eurosiris-Bingo las Vegas A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011972491_eurosiris.png",
+          "pj": 10,
+          "g": 4,
+          "e": 3,
+          "p": 3,
+          "gf": 35,
+          "gc": 29,
+          "dg": 6,
           "pts": 15
         },
         {
@@ -7356,17 +7516,32 @@
           "nombre": "Obispo Perello A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012146202_logoadop.png",
-          "pj": 10,
+          "pj": 11,
           "g": 3,
           "e": 4,
-          "p": 3,
-          "gf": 41,
-          "gc": 47,
-          "dg": -6,
+          "p": 4,
+          "gf": 45,
+          "gc": 52,
+          "dg": -7,
           "pts": 13
         },
         {
           "pos": 12,
+          "id": "18734838",
+          "nombre": "Ciudad Villa de Vallecas F.S.",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012167978_1988_JVK_AZUL__1_.png",
+          "pj": 11,
+          "g": 4,
+          "e": 1,
+          "p": 6,
+          "gf": 35,
+          "gc": 61,
+          "dg": -26,
+          "pts": 13
+        },
+        {
+          "pos": 13,
           "id": "17145583",
           "nombre": "Rivas Futsal-Youfirst Smart Finace",
           "nuestro": false,
@@ -7379,21 +7554,6 @@
           "gc": 50,
           "dg": -12,
           "pts": 12
-        },
-        {
-          "pos": 13,
-          "id": "18734838",
-          "nombre": "Ciudad Villa de Vallecas F.S.",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012167978_1988_JVK_AZUL__1_.png",
-          "pj": 10,
-          "g": 3,
-          "e": 1,
-          "p": 6,
-          "gf": 27,
-          "gc": 58,
-          "dg": -31,
-          "pts": 10
         },
         {
           "pos": 14,
@@ -7431,13 +7591,13 @@
           "nombre": "La Villa Mostoles A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155552_Escudo_Cde_La_Villa.png",
-          "pj": 10,
+          "pj": 11,
           "g": 1,
           "e": 1,
-          "p": 8,
+          "p": 9,
           "gf": 28,
-          "gc": 59,
-          "dg": -31,
+          "gc": 60,
+          "dg": -32,
           "pts": 4
         }
       ],
@@ -7685,17 +7845,32 @@
           "nombre": "Club Futbol Sala Femenino San Fernando B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003259_escudo_sanfer_web.jpg",
-          "pj": 7,
-          "g": 6,
+          "pj": 8,
+          "g": 7,
           "e": 0,
           "p": 1,
-          "gf": 29,
-          "gc": 15,
+          "gf": 33,
+          "gc": 16,
+          "dg": 17,
+          "pts": 21
+        },
+        {
+          "pos": 3,
+          "id": "17149226",
+          "nombre": "Alcorcon Fsf C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
+          "pj": 8,
+          "g": 6,
+          "e": 0,
+          "p": 2,
+          "gf": 27,
+          "gc": 13,
           "dg": 14,
           "pts": 18
         },
         {
-          "pos": 3,
+          "pos": 4,
           "id": "18694124",
           "nombre": "Futsala Villaverde",
           "nuestro": true,
@@ -7710,52 +7885,22 @@
           "pts": 15
         },
         {
-          "pos": 4,
-          "id": "17149226",
-          "nombre": "Alcorcon Fsf C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
-          "pj": 7,
-          "g": 5,
-          "e": 0,
-          "p": 2,
-          "gf": 22,
-          "gc": 11,
-          "dg": 11,
-          "pts": 15
-        },
-        {
           "pos": 5,
-          "id": "17145541",
-          "nombre": "Torrejon Sala Five Play- Dominos Pizza",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155442_escudo_torrejon_FIVE_PLAY_sala.jpg",
-          "pj": 7,
-          "g": 4,
-          "e": 0,
-          "p": 3,
-          "gf": 23,
-          "gc": 18,
-          "dg": 5,
-          "pts": 12
-        },
-        {
-          "pos": 6,
           "id": "18405554",
           "nombre": "Leganes F.S. Masdeporte B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155551_Captura_de_pantalla_2026_06_01_113319.png",
-          "pj": 6,
-          "g": 4,
+          "pj": 7,
+          "g": 5,
           "e": 0,
           "p": 2,
-          "gf": 18,
-          "gc": 13,
-          "dg": 5,
-          "pts": 12
+          "gf": 24,
+          "gc": 17,
+          "dg": 7,
+          "pts": 15
         },
         {
-          "pos": 7,
+          "pos": 6,
           "id": "21476536",
           "nombre": "Agrupacion Auto-Escuela Simancas",
           "nuestro": false,
@@ -7770,22 +7915,22 @@
           "pts": 12
         },
         {
-          "pos": 8,
-          "id": "17149523",
-          "nombre": "Futsi Atletico Navalcarnero-Frozen C",
+          "pos": 7,
+          "id": "17145541",
+          "nombre": "Torrejon Sala Five Play- Dominos Pizza",
           "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155555_Escudo_Futsi.png",
-          "pj": 7,
-          "g": 3,
-          "e": 1,
-          "p": 3,
-          "gf": 16,
-          "gc": 26,
-          "dg": -10,
-          "pts": 10
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155442_escudo_torrejon_FIVE_PLAY_sala.jpg",
+          "pj": 8,
+          "g": 4,
+          "e": 0,
+          "p": 4,
+          "gf": 24,
+          "gc": 22,
+          "dg": 2,
+          "pts": 12
         },
         {
-          "pos": 9,
+          "pos": 8,
           "id": "18730009",
           "nombre": "Alaro Deportiva A",
           "nuestro": false,
@@ -7800,7 +7945,37 @@
           "pts": 10
         },
         {
+          "pos": 9,
+          "id": "17149523",
+          "nombre": "Futsi Atletico Navalcarnero-Frozen C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155555_Escudo_Futsi.png",
+          "pj": 8,
+          "g": 3,
+          "e": 1,
+          "p": 4,
+          "gf": 18,
+          "gc": 31,
+          "dg": -13,
+          "pts": 10
+        },
+        {
           "pos": 10,
+          "id": "18378875",
+          "nombre": "F.S. Diagonal A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
+          "pj": 8,
+          "g": 3,
+          "e": 0,
+          "p": 5,
+          "gf": 22,
+          "gc": 27,
+          "dg": -5,
+          "pts": 9
+        },
+        {
+          "pos": 11,
           "id": "17148272",
           "nombre": "Ad Collado-Villalba-Cobiosa A",
           "nuestro": false,
@@ -7815,33 +7990,18 @@
           "pts": 9
         },
         {
-          "pos": 11,
-          "id": "18378875",
-          "nombre": "F.S. Diagonal A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-          "pj": 7,
-          "g": 2,
-          "e": 0,
-          "p": 5,
-          "gf": 19,
-          "gc": 27,
-          "dg": -8,
-          "pts": 6
-        },
-        {
           "pos": 12,
           "id": "21430669",
           "nombre": "Moralzarzal Futsal-Toolydo",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012158637_escudo_club_positivo.png",
-          "pj": 7,
+          "pj": 8,
           "g": 2,
           "e": 0,
-          "p": 5,
-          "gf": 18,
-          "gc": 39,
-          "dg": -21,
+          "p": 6,
+          "gf": 22,
+          "gc": 45,
+          "dg": -23,
           "pts": 6
         },
         {
@@ -7865,13 +8025,13 @@
           "nombre": "Cfs Artilleros Moratalaz",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012160800_Escudo_bueno.png",
-          "pj": 7,
+          "pj": 8,
           "g": 0,
           "e": 0,
-          "p": 7,
+          "p": 8,
           "gf": 4,
-          "gc": 32,
-          "dg": -28,
+          "gc": 35,
+          "dg": -31,
           "pts": 0
         }
       ],
@@ -7913,6 +8073,21 @@
         },
         {
           "pos": 3,
+          "id": "17146979",
+          "nombre": "Alcorcon F.S. B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
+          "pj": 11,
+          "g": 7,
+          "e": 1,
+          "p": 3,
+          "gf": 67,
+          "gc": 35,
+          "dg": 32,
+          "pts": 22
+        },
+        {
+          "pos": 4,
           "id": "17149302",
           "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
           "nuestro": false,
@@ -7927,7 +8102,7 @@
           "pts": 21
         },
         {
-          "pos": 4,
+          "pos": 5,
           "id": "17148793",
           "nombre": "Inter Futbol Sala-Jp Financial B",
           "nuestro": false,
@@ -7940,21 +8115,6 @@
           "gc": 32,
           "dg": 22,
           "pts": 20
-        },
-        {
-          "pos": 5,
-          "id": "17146979",
-          "nombre": "Alcorcon F.S. B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
-          "pj": 10,
-          "g": 6,
-          "e": 1,
-          "p": 3,
-          "gf": 59,
-          "gc": 35,
-          "dg": 24,
-          "pts": 19
         },
         {
           "pos": 6,
@@ -8007,13 +8167,13 @@
           "nombre": "Paraiso Sagrados Corazones A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265598_paraiso.png",
-          "pj": 9,
+          "pj": 10,
           "g": 4,
           "e": 1,
-          "p": 4,
+          "p": 5,
           "gf": 50,
-          "gc": 41,
-          "dg": 9,
+          "gc": 49,
+          "dg": 1,
           "pts": 13
         },
         {
@@ -8134,14 +8294,14 @@
           "nombre": "F.S. Diagonal C",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-          "pj": 6,
-          "g": 6,
+          "pj": 7,
+          "g": 7,
           "e": 0,
           "p": 0,
-          "gf": 27,
+          "gf": 35,
           "gc": 6,
-          "dg": 21,
-          "pts": 18
+          "dg": 29,
+          "pts": 21
         },
         {
           "pos": 2,
@@ -8149,14 +8309,14 @@
           "nombre": "La Villa Mostoles B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155552_Escudo_Cde_La_Villa.png",
-          "pj": 6,
-          "g": 5,
+          "pj": 7,
+          "g": 6,
           "e": 0,
           "p": 1,
-          "gf": 32,
+          "gf": 44,
           "gc": 8,
-          "dg": 24,
-          "pts": 15
+          "dg": 36,
+          "pts": 18
         },
         {
           "pos": 3,
@@ -8239,14 +8399,14 @@
           "nombre": "Futsala Villaverde B",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "pj": 6,
+          "pj": 7,
           "g": 3,
-          "e": 1,
+          "e": 2,
           "p": 2,
-          "gf": 19,
-          "gc": 16,
+          "gf": 20,
+          "gc": 17,
           "dg": 3,
-          "pts": 10
+          "pts": 11
         },
         {
           "pos": 9,
@@ -8280,33 +8440,33 @@
         },
         {
           "pos": 11,
-          "id": "18921921",
-          "nombre": "E.F.S. Humanes B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156624_CDE_EFS_HUMANES_DEFINITIV.png",
-          "pj": 6,
-          "g": 1,
-          "e": 1,
-          "p": 4,
-          "gf": 8,
-          "gc": 24,
-          "dg": -16,
-          "pts": 4
-        },
-        {
-          "pos": 12,
           "id": "26752417",
           "nombre": "Mostoles Sur FS (FS)",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014263030_Escudo_mostoles_sur_FS__1_.png",
-          "pj": 6,
+          "pj": 7,
           "g": 1,
-          "e": 0,
+          "e": 1,
           "p": 5,
-          "gf": 11,
-          "gc": 19,
+          "gf": 12,
+          "gc": 20,
           "dg": -8,
-          "pts": 3
+          "pts": 4
+        },
+        {
+          "pos": 12,
+          "id": "18921921",
+          "nombre": "E.F.S. Humanes B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156624_CDE_EFS_HUMANES_DEFINITIV.png",
+          "pj": 7,
+          "g": 1,
+          "e": 1,
+          "p": 5,
+          "gf": 8,
+          "gc": 36,
+          "dg": -28,
+          "pts": 4
         },
         {
           "pos": 13,
@@ -8329,13 +8489,13 @@
           "nombre": "C.S.D. Parque de Lisboa Futsal",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014311648_parque_lisboa.png",
-          "pj": 5,
+          "pj": 6,
           "g": 0,
           "e": 0,
-          "p": 5,
+          "p": 6,
           "gf": 6,
-          "gc": 16,
-          "dg": -10,
+          "gc": 24,
+          "dg": -18,
           "pts": 0
         }
       ],
