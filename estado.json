@@ -972,6 +972,21 @@
      "pts": 20
     },
     {
+     "dg": 16,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
+     "g": 6,
+     "gc": 35,
+     "gf": 51,
+     "id": "18586496",
+     "nombre": "Futsala Villaverde A",
+     "nuestro": true,
+     "p": 3,
+     "pj": 10,
+     "pos": 6,
+     "pts": 19
+    },
+    {
      "dg": 2,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
@@ -983,23 +998,8 @@
      "nuestro": false,
      "p": 3,
      "pj": 10,
-     "pos": 6,
-     "pts": 17
-    },
-    {
-     "dg": 11,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-     "g": 5,
-     "gc": 32,
-     "gf": 43,
-     "id": "18586496",
-     "nombre": "Futsala Villaverde A",
-     "nuestro": true,
-     "p": 3,
-     "pj": 9,
      "pos": 7,
-     "pts": 16
+     "pts": 17
     },
     {
      "dg": -6,
@@ -1032,17 +1032,17 @@
      "pts": 13
     },
     {
-     "dg": -4,
+     "dg": -9,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265563_escudo_udrb_nuevo_dtf.png",
      "g": 4,
-     "gc": 46,
-     "gf": 42,
+     "gc": 54,
+     "gf": 45,
      "id": "17145361",
      "nombre": "Union Deportiva las Rozas Boadilla-Ast Tcnet",
      "nuestro": false,
-     "p": 5,
-     "pj": 10,
+     "p": 6,
+     "pj": 11,
      "pos": 10,
      "pts": 13
     },
@@ -6145,7 +6145,7 @@
     "FUTSALA VILLAVERDE 'A'"
    ],
    "pos": [
-    7,
+    6,
     5
    ],
    "resultado": null,
@@ -9506,6 +9506,24 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014263030_Escudo_mostoles_sur_FS__1_.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "CDE MOSTOLES SUR FS (FS)",
+     "jugador": "DIEGO LOPEZ CASANOVA",
+     "lado": "local",
+     "minuto": 10,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "IKER GUILLERMO SIMBAÑA VASQUEZ",
+     "lado": "visitante",
+     "minuto": 13,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera Juvenil FS Grupo 5",
    "hora": "11:15",
    "jornada": 7,
@@ -9517,7 +9535,11 @@
     12,
     5
    ],
-   "resultado": null,
+   "resultado": [
+    1,
+    1
+   ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas",
    "visitante": [
     "21727163",
