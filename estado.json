@@ -49,33 +49,33 @@
     },
     {
      "dg": 11,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 5,
-     "gc": 16,
-     "gf": 27,
+     "gc": 18,
+     "gf": 29,
      "id": "18694124",
      "nombre": "Futsala Villaverde",
      "nuestro": true,
      "p": 2,
-     "pj": 7,
+     "pj": 8,
      "pos": 4,
-     "pts": 15
+     "pts": 16
     },
     {
      "dg": 7,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155551_Captura_de_pantalla_2026_06_01_113319.png",
      "g": 5,
-     "gc": 17,
-     "gf": 24,
+     "gc": 19,
+     "gf": 26,
      "id": "18405554",
      "nombre": "Leganes F.S. Masdeporte B",
      "nuestro": false,
      "p": 2,
-     "pj": 7,
+     "pj": 8,
      "pos": 5,
-     "pts": 15
+     "pts": 16
     },
     {
      "dg": 4,
@@ -309,6 +309,21 @@
      "pts": 16
     },
     {
+     "dg": -1,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
+     "g": 5,
+     "gc": 48,
+     "gf": 47,
+     "id": "17149145",
+     "nombre": "Futsala Villaverde A",
+     "nuestro": true,
+     "p": 5,
+     "pj": 11,
+     "pos": 7,
+     "pts": 16
+    },
+    {
      "dg": -5,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
@@ -320,22 +335,22 @@
      "nuestro": false,
      "p": 4,
      "pj": 11,
-     "pos": 7,
+     "pos": 8,
      "pts": 15
     },
     {
-     "dg": 6,
+     "dg": 4,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011972491_eurosiris.png",
      "g": 4,
-     "gc": 29,
-     "gf": 35,
+     "gc": 35,
+     "gf": 39,
      "id": "17210303",
      "nombre": "C.F.S. Eurosiris-Bingo las Vegas A",
      "nuestro": false,
-     "p": 3,
-     "pj": 10,
-     "pos": 8,
+     "p": 4,
+     "pj": 11,
+     "pos": 9,
      "pts": 15
     },
     {
@@ -350,21 +365,6 @@
      "nuestro": false,
      "p": 6,
      "pj": 11,
-     "pos": 9,
-     "pts": 13
-    },
-    {
-     "dg": -3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-     "g": 4,
-     "gc": 44,
-     "gf": 41,
-     "id": "17149145",
-     "nombre": "Futsala Villaverde A",
-     "nuestro": true,
-     "p": 5,
-     "pj": 10,
      "pos": 10,
      "pts": 13
     },
@@ -681,19 +681,19 @@
   "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
    "filas": [
     {
-     "dg": 21,
+     "dg": 23,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011730007_ESCUDO_OFICIAL_ok.png",
-     "g": 8,
+     "g": 9,
      "gc": 30,
-     "gf": 51,
+     "gf": 53,
      "id": "17151976",
      "nombre": "Club C.F.S. el Alamo B",
      "nuestro": false,
      "p": 1,
-     "pj": 9,
+     "pj": 10,
      "pos": 1,
-     "pts": 24
+     "pts": 27
     },
     {
      "dg": 20,
@@ -727,21 +727,6 @@
     },
     {
      "dg": 5,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-     "g": 5,
-     "gc": 25,
-     "gf": 30,
-     "id": "18728896",
-     "nombre": "Fuenlabrada Futbol Sala A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 10,
-     "pos": 4,
-     "pts": 18
-    },
-    {
-     "dg": 5,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265535_Athletic_Mostoles.png",
      "g": 6,
@@ -751,6 +736,21 @@
      "nombre": "Athletic Mostoles B",
      "nuestro": false,
      "p": 4,
+     "pj": 10,
+     "pos": 4,
+     "pts": 18
+    },
+    {
+     "dg": 5,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
+     "g": 5,
+     "gc": 25,
+     "gf": 30,
+     "id": "18728896",
+     "nombre": "Fuenlabrada Futbol Sala A",
+     "nuestro": false,
+     "p": 2,
      "pj": 10,
      "pos": 5,
      "pts": 18
@@ -846,17 +846,17 @@
      "pts": 8
     },
     {
-     "dg": -8,
+     "dg": -10,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
      "g": 1,
-     "gc": 43,
+     "gc": 45,
      "gf": 35,
      "id": "21476720",
      "nombre": "Atletico Trabenco Zarzaquemada B",
      "nuestro": false,
-     "p": 4,
-     "pj": 9,
+     "p": 5,
+     "pj": 10,
      "pos": 12,
      "pts": 7
     },
@@ -4546,7 +4546,7 @@
     "FUTSALA VILLAVERDE 'A'"
    ],
    "pos": [
-    10,
+    7,
     6
    ],
    "resultado": null,
@@ -6113,6 +6113,96 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265563_escudo_udrb_nuevo_dtf.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-11-29",
+   "goles": [
+    {
+     "equipo": "UNION DEPORTIVA LAS ROZAS BOADILLA - AST TCNET",
+     "jugador": "JAIME GUTIERREZ APARICIO",
+     "lado": "local",
+     "minuto": 13,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "FRANCISCO DE ASIS ESCUDERO QUEREJAZU",
+     "lado": "visitante",
+     "minuto": 17,
+     "penalti": false,
+     "propia": true
+    },
+    {
+     "equipo": "UNION DEPORTIVA LAS ROZAS BOADILLA - AST TCNET",
+     "jugador": "JAIME GUTIERREZ APARICIO",
+     "lado": "local",
+     "minuto": 29,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "UNION DEPORTIVA LAS ROZAS BOADILLA - AST TCNET",
+     "jugador": "JAIME GUTIERREZ APARICIO",
+     "lado": "local",
+     "minuto": 30,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "CARLOS BAUTISTA CODESO",
+     "lado": "visitante",
+     "minuto": 21,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ANTONIO TOROVICH ESCOBAR",
+     "lado": "visitante",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ANTONIO TOROVICH ESCOBAR",
+     "lado": "visitante",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "DOMINIK FRACZYK",
+     "lado": "visitante",
+     "minuto": 32,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ANDRES GARCIA SOTOCA BERRIOBEÑA",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "CARLOS OTERO SIERRA",
+     "lado": "visitante",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "GONZALO ORTIZ PEÑA",
+     "lado": "visitante",
+     "minuto": 37,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
    "hora": "18:20",
    "jornada": 11,
@@ -6124,7 +6214,47 @@
     10,
     6
    ],
-   "resultado": null,
+   "resultado": [
+    3,
+    8
+   ],
+   "tarjetas": [
+    {
+     "equipo": "UNION DEPORTIVA LAS ROZAS BOADILLA - AST TCNET",
+     "jugador": "BOSCO GONZALEZ MASSA",
+     "lado": "local",
+     "minuto": 18,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "MOAD ABABOU IDIR",
+     "lado": "visitante",
+     "minuto": 12,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "CARLOS BAUTISTA CODESO",
+     "lado": "visitante",
+     "minuto": 21,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ALVARO SABROSO GOMEZ",
+     "lado": "visitante",
+     "minuto": 25,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ANTONIO TOROVICH ESCOBAR",
+     "lado": "visitante",
+     "minuto": 38,
+     "tipo": "roja"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
    "visitante": [
     "18586496",
