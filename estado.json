@@ -2785,12 +2785,12 @@
   },
   "5575590": {
    "acta": "https://www.elbalondemadrid.es/acta/5575590?temporada=22&competicion=26738243&grupo=26738244",
-   "campo": "ALCORCON - P.M. M-4 Mª JOSE CALERO (futbol sala)",
+   "campo": "ALCORCON - P.M. SANTO DOMINGO pista 7 (futbol sala)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-12",
    "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
-   "hora": null,
+   "hora": "18:00",
    "jornada": 11,
    "local": [
     "19361376",
@@ -8490,7 +8490,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
    "fecha": "2026-12-12",
    "grupo": "Alevín 1ª Fase FS Grupo 4",
-   "hora": "19:00",
+   "hora": "16:00",
    "jornada": 8,
    "local": [
     "25048394",
@@ -9074,7 +9074,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
    "fecha": "2026-12-12",
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
-   "hora": "16:00",
+   "hora": "19:00",
    "jornada": 8,
    "local": [
     "26731723",
