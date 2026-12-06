@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-06 15:47",
+  "generado": "2026-12-06 18:39",
   "desde": "2026-12-05",
   "hasta": "2026-12-06",
   "texto": "",
   "resultados_desde": "2026-12-05",
   "resultados_hasta": "2026-12-06",
-  "resultados": "",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *MARTES 01/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n🟡 *(5º)* *_Futsala Villaverde A_* 5 - 5 *(8º)* Paraiso Sagrados Corazones A",
   "sin_partido": [
     "Alevín 1ª Fase FS Grupo 4",
     "Benjamín 1ª Fase FS Grupo 4",
@@ -76,7 +76,7 @@
     {
       "sabado": "2026-12-05",
       "partidos": "",
-      "resultados": ""
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *MARTES 01/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n🟡 *(5º)* *_Futsala Villaverde A_* 5 - 5 *(8º)* Paraiso Sagrados Corazones A"
     },
     {
       "sabado": "2026-12-12",
@@ -5870,7 +5870,112 @@
     },
     {
       "sabado": "2026-12-05",
-      "partidos": []
+      "partidos": [
+        {
+          "fecha": "2026-12-01",
+          "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
+          "jornada": 9,
+          "local": "Futsala Villaverde A",
+          "visitante": "Paraiso Sagrados Corazones A",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265598_paraiso.png",
+          "resultado": [
+            5,
+            5
+          ],
+          "goles": [
+            {
+              "minuto": 3,
+              "jugador": "DOMINIK FRACZYK",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 33,
+              "jugador": "GONZALO ORTIZ PEÑA",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 35,
+              "jugador": "HUGO ZORRILLA MELENDO",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 36,
+              "jugador": "ANDRES GARCIA SOTOCA BERRIOBEÑA",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 39,
+              "jugador": "GONZALO ORTIZ PEÑA",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 30,
+              "jugador": "ALVARO SANCHIS MORALEJA",
+              "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 34,
+              "jugador": "MARTIN LLORENS RESTREPO",
+              "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 36,
+              "jugador": "MARKEL GONZALEZ-MESONES PAYÁS",
+              "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 38,
+              "jugador": "MIGUEL BARRADO RIBERA",
+              "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 39,
+              "jugador": "MIGUEL BARRADO RIBERA",
+              "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
+          "tarjetas": [
+            {
+              "minuto": 39,
+              "jugador": "ALVARO SABROSO GOMEZ",
+              "equipo": "FUTSALA VILLAVERDE 'A'",
+              "tipo": "amarilla",
+              "lado": "local"
+            }
+          ]
+        }
+      ]
     },
     {
       "sabado": "2026-12-12",

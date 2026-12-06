@@ -5981,6 +5981,88 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265598_paraiso.png",
    "fecha": "2026-12-01",
+   "goles": [
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "DOMINIK FRACZYK",
+     "lado": "local",
+     "minuto": 3,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "GONZALO ORTIZ PEÑA",
+     "lado": "local",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "HUGO ZORRILLA MELENDO",
+     "lado": "local",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ANDRES GARCIA SOTOCA BERRIOBEÑA",
+     "lado": "local",
+     "minuto": 36,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "GONZALO ORTIZ PEÑA",
+     "lado": "local",
+     "minuto": 39,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+     "jugador": "ALVARO SANCHIS MORALEJA",
+     "lado": "visitante",
+     "minuto": 30,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+     "jugador": "MARTIN LLORENS RESTREPO",
+     "lado": "visitante",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+     "jugador": "MARKEL GONZALEZ-MESONES PAYÁS",
+     "lado": "visitante",
+     "minuto": 36,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+     "jugador": "MIGUEL BARRADO RIBERA",
+     "lado": "visitante",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE PARAISO SAGRADOS CORAZONES 'A'",
+     "jugador": "MIGUEL BARRADO RIBERA",
+     "lado": "visitante",
+     "minuto": 39,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
    "hora": "19:30",
    "jornada": 9,
@@ -5992,7 +6074,19 @@
     5,
     8
    ],
-   "resultado": null,
+   "resultado": [
+    5,
+    5
+   ],
+   "tarjetas": [
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "ALVARO SABROSO GOMEZ",
+     "lado": "local",
+     "minuto": 39,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
    "visitante": [
     "19068045",
