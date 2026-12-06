@@ -1468,43 +1468,43 @@
    "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas": {
     "actual": 9,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas": {
     "actual": 12,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas": {
     "actual": 8,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
     "actual": 11,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas": {
     "actual": 12,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26750017/grupo/28105968/jornadas": {
     "actual": 8,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 9
    },
    "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas": {
     "actual": 8,
     "cursor": null,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-06",
     "total": 9
    }
   },
@@ -7594,7 +7594,7 @@
   },
   "5578242": {
    "acta": "https://www.elbalondemadrid.es/acta/5578242?temporada=22&competicion=26738218&grupo=26738219",
-   "campo": "LEGANES - CIUDAD DEPORTIVA LA FORTUNA (futbol sala)",
+   "campo": "LEGANES - P.M. LA CANTERA (futbol sala)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155551_Captura_de_pantalla_2026_06_01_113319.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2027-02-27",
