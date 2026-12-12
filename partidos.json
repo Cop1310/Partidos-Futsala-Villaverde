@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-11 23:33",
+  "generado": "2026-12-12 22:12",
   "desde": "2026-12-12",
   "hasta": "2026-12-13",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(2º)* F.S. Diagonal A\n\n⏰ *17:30h* - Tercera División FS Grupo 3\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(7º)* *_Futsala Villaverde A_* - *(6º)* Sporting Morata F.S. A\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. Santo Domingo Pista 7\n⚽ *(2º)* San Jose de Valderas-Valderas F.S. A - *(9º)* *_Futsala Villaverde B_*\n\n⏰ *19:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(10º)* *_Futsala Villaverde_* - *(1º)* Alcorcon F.S. A\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *14:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(6º)* *_Futsala Villaverde A_* - *(5º)* Inter Futbol Sala-Jp Financial B\n\n⏰ *18:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(8º)* *_Futsala Villaverde B_* - *(6º)* Intersala Mostoles\n\n⏰ *19:30h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(14º)* Cfs Artilleros Moratalaz",
-  "resultados_desde": "2026-12-05",
-  "resultados_hasta": "2026-12-06",
-  "resultados": "━━━━━━━━━━━━━━━━\n📅 *MARTES 01/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n🟡 *(5º)* *_Futsala Villaverde A_* 5 - 5 *(8º)* Paraiso Sagrados Corazones A",
+  "resultados_desde": "2026-12-12",
+  "resultados_hasta": "2026-12-13",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n🔴 *(4º)* *_Futsala Villaverde_* 1 - 4 *(2º)* F.S. Diagonal A\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. Santo Domingo Pista 7\n🔴 *(2º)* San Jose de Valderas-Valderas F.S. A 7 - 5 *(9º)* *_Futsala Villaverde B_*",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -73,11 +73,11 @@
     {
       "sabado": "2026-12-12",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(2º)* F.S. Diagonal A\n\n⏰ *17:30h* - Tercera División FS Grupo 3\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(7º)* *_Futsala Villaverde A_* - *(6º)* Sporting Morata F.S. A\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. Santo Domingo Pista 7\n⚽ *(2º)* San Jose de Valderas-Valderas F.S. A - *(9º)* *_Futsala Villaverde B_*\n\n⏰ *19:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(10º)* *_Futsala Villaverde_* - *(1º)* Alcorcon F.S. A\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 13/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *14:20h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(6º)* *_Futsala Villaverde A_* - *(5º)* Inter Futbol Sala-Jp Financial B\n\n⏰ *18:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(8º)* *_Futsala Villaverde B_* - *(6º)* Intersala Mostoles\n\n⏰ *19:30h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 9_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde_* - *(14º)* Cfs Artilleros Moratalaz",
-      "resultados": ""
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *16:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 8_\n📍 Pabellón: P.M. Plata y Castañar\n🔴 *(4º)* *_Futsala Villaverde_* 1 - 4 *(2º)* F.S. Diagonal A\n\n⏰ *18:00h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 11_\n📍 Pabellón: Alcorcon - P.M. Santo Domingo Pista 7\n🔴 *(2º)* San Jose de Valderas-Valderas F.S. A 7 - 5 *(9º)* *_Futsala Villaverde B_*"
     },
     {
       "sabado": "2026-12-19",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *MARTES 15/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 3_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(7º)* *_Futsala Villaverde_* - *(4º)* Mrb F.S. Mostoles-Ciudad de Mostoles B\n\n━━━━━━━━━━━━━━━━\n📅 *MIÉRCOLES 16/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 4_\n📍 Pabellón: Col. el Valle las Tablas\n⚽ *(9º)* El Valle (FS) C - *(8º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:30h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde B_* - Atletico Trabenco Zarzaquemada B\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Tercera División FS Grupo 3\n📌 _Jornada 13_\n📍 Pabellón: Aranjuez - P.M. Agustin Marañon\n⚽ Don P'Alpie Aranjuez F.S.- Cafeteria la Tacita - *_Futsala Villaverde A_*\n\n🏆 Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 10_\n📍 Pabellón: Parla - P.M. el Nido\n⚽ F.S. Diagonal A - *_Futsala Villaverde_*\n\n🏆 Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 13_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ Alcorcon F.S. B - *_Futsala Villaverde A_*\n\n🏆 Primera Juvenil FS Grupo 5\n📌 _Jornada 9_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ San Jose de Valderas-Valderas F.S. B - *_Futsala Villaverde B_*\n\n🏆 Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Parla - P.M. Supera Parla Este\n⚽ Futbol Sala Parla (FS) - *_Futsala Villaverde_*\n\n🏆 Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Col. Escuelas Pias Carabanchel\n⚽ Sport Latina-Em Aluche FS - *_Futsala Villaverde_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *MARTES 15/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 3_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(7º)* *_Futsala Villaverde_* - *(4º)* Mrb F.S. Mostoles-Ciudad de Mostoles B\n\n━━━━━━━━━━━━━━━━\n📅 *MIÉRCOLES 16/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *19:30h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 4_\n📍 Pabellón: Col. el Valle las Tablas\n⚽ *(9º)* El Valle (FS) C - *(8º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *17:45h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 10_\n📍 Pabellón: Parla - P.M. el Nido\n⚽ F.S. Diagonal A - *_Futsala Villaverde_*\n\n⏰ *18:30h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *_Futsala Villaverde B_* - Atletico Trabenco Zarzaquemada B\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 20/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *17:15h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 13_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ Alcorcon F.S. B - *_Futsala Villaverde A_*\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Tercera División FS Grupo 3\n📌 _Jornada 13_\n📍 Pabellón: Aranjuez - P.M. Agustin Marañon\n⚽ Don P'Alpie Aranjuez F.S.- Cafeteria la Tacita - *_Futsala Villaverde A_*\n\n🏆 Primera Juvenil FS Grupo 5\n📌 _Jornada 9_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ San Jose de Valderas-Valderas F.S. B - *_Futsala Villaverde B_*\n\n🏆 Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Parla - P.M. Supera Parla Este\n⚽ Futbol Sala Parla (FS) - *_Futsala Villaverde_*\n\n🏆 Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Col. Escuelas Pias Carabanchel\n⚽ Sport Latina-Em Aluche FS - *_Futsala Villaverde_*",
       "resultados": ""
     },
     {
@@ -5971,7 +5971,38 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": []
+      "partidos": [
+        {
+          "fecha": "2026-12-12",
+          "grupo": "Alevín 1ª Fase FS Grupo 4",
+          "jornada": 8,
+          "local": "Futsala Villaverde",
+          "visitante": "F.S. Diagonal A",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
+          "resultado": [
+            1,
+            4
+          ],
+          "goles": [],
+          "tarjetas": []
+        },
+        {
+          "fecha": "2026-12-12",
+          "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
+          "jornada": 11,
+          "local": "San Jose de Valderas-Valderas F.S. A",
+          "visitante": "Futsala Villaverde B",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
+          "resultado": [
+            7,
+            5
+          ],
+          "goles": [],
+          "tarjetas": []
+        }
+      ]
     },
     {
       "sabado": "2026-12-19",
@@ -6728,24 +6759,6 @@
         },
         {
           "fecha": "2026-12-19",
-          "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
-          "jornada": 12,
-          "local": "Futsala Villaverde B",
-          "visitante": "Atletico Trabenco Zarzaquemada B",
-          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg"
-        },
-        {
-          "fecha": "2026-12-19",
-          "grupo": "Tercera División FS Grupo 3",
-          "jornada": 13,
-          "local": "Don P'Alpie Aranjuez F.S.- Cafeteria la Tacita",
-          "visitante": "Futsala Villaverde A",
-          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000013482_Escudo_Don_Palpie.jpg",
-          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
-        },
-        {
-          "fecha": "2026-12-19",
           "grupo": "Primera División Autonómica Femenino FS Grupo Único",
           "jornada": 10,
           "local": "F.S. Diagonal A",
@@ -6755,11 +6768,29 @@
         },
         {
           "fecha": "2026-12-19",
+          "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
+          "jornada": 12,
+          "local": "Futsala Villaverde B",
+          "visitante": "Atletico Trabenco Zarzaquemada B",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg"
+        },
+        {
+          "fecha": "2026-12-20",
           "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
           "jornada": 13,
           "local": "Alcorcon F.S. B",
           "visitante": "Futsala Villaverde A",
           "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
+        },
+        {
+          "fecha": "2026-12-19",
+          "grupo": "Tercera División FS Grupo 3",
+          "jornada": 13,
+          "local": "Don P'Alpie Aranjuez F.S.- Cafeteria la Tacita",
+          "visitante": "Futsala Villaverde A",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000013482_Escudo_Don_Palpie.jpg",
           "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
         },
         {
@@ -7898,14 +7929,14 @@
           "nombre": "San Jose de Valderas-Valderas F.S. A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
-          "pj": 10,
-          "g": 8,
+          "pj": 11,
+          "g": 9,
           "e": 0,
           "p": 2,
-          "gf": 51,
-          "gc": 31,
-          "dg": 20,
-          "pts": 24
+          "gf": 58,
+          "gc": 36,
+          "dg": 22,
+          "pts": 27
         },
         {
           "pos": 3,
@@ -7913,32 +7944,17 @@
           "nombre": "Club Escuela Deportiva Manila-Estrellas A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267688_MANILA.png",
-          "pj": 10,
-          "g": 7,
+          "pj": 11,
+          "g": 8,
           "e": 1,
           "p": 2,
-          "gf": 63,
-          "gc": 43,
-          "dg": 20,
-          "pts": 22
+          "gf": 66,
+          "gc": 44,
+          "dg": 22,
+          "pts": 25
         },
         {
           "pos": 4,
-          "id": "18728896",
-          "nombre": "Fuenlabrada Futbol Sala A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-          "pj": 10,
-          "g": 5,
-          "e": 3,
-          "p": 2,
-          "gf": 30,
-          "gc": 25,
-          "dg": 5,
-          "pts": 18
-        },
-        {
-          "pos": 5,
           "id": "21431859",
           "nombre": "Athletic Mostoles B",
           "nuestro": false,
@@ -7953,18 +7969,33 @@
           "pts": 18
         },
         {
+          "pos": 5,
+          "id": "18728896",
+          "nombre": "Fuenlabrada Futbol Sala A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
+          "pj": 10,
+          "g": 5,
+          "e": 3,
+          "p": 2,
+          "gf": 30,
+          "gc": 25,
+          "dg": 5,
+          "pts": 18
+        },
+        {
           "pos": 6,
           "id": "17145360",
           "nombre": "Casco Antiguo Carabanchel B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014271119_casco_antiguo.png",
-          "pj": 10,
+          "pj": 11,
           "g": 4,
           "e": 1,
-          "p": 5,
-          "gf": 42,
-          "gc": 39,
-          "dg": 3,
+          "p": 6,
+          "gf": 43,
+          "gc": 42,
+          "dg": 1,
           "pts": 13
         },
         {
@@ -7973,17 +8004,32 @@
           "nombre": "Futsal Pinto-Grupo Egido",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
-          "pj": 8,
+          "pj": 9,
           "g": 4,
           "e": 1,
-          "p": 3,
-          "gf": 38,
-          "gc": 38,
-          "dg": 0,
+          "p": 4,
+          "gf": 43,
+          "gc": 44,
+          "dg": -1,
           "pts": 13
         },
         {
           "pos": 8,
+          "id": "18583719",
+          "nombre": "Escuela Deportiva Brunete",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265590_brunete.png",
+          "pj": 11,
+          "g": 4,
+          "e": 1,
+          "p": 6,
+          "gf": 38,
+          "gc": 53,
+          "dg": -15,
+          "pts": 13
+        },
+        {
+          "pos": 9,
           "id": "18952209",
           "nombre": "Colme Futsal",
           "nuestro": false,
@@ -7998,34 +8044,19 @@
           "pts": 12
         },
         {
-          "pos": 9,
+          "pos": 10,
           "id": "18456762",
           "nombre": "Futsala Villaverde B",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "pj": 9,
-          "g": 3,
-          "e": 2,
-          "p": 4,
-          "gf": 39,
-          "gc": 46,
-          "dg": -7,
-          "pts": 11
-        },
-        {
-          "pos": 10,
-          "id": "18583719",
-          "nombre": "Escuela Deportiva Brunete",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265590_brunete.png",
           "pj": 10,
           "g": 3,
-          "e": 1,
-          "p": 6,
-          "gf": 32,
-          "gc": 48,
-          "dg": -16,
-          "pts": 10
+          "e": 2,
+          "p": 5,
+          "gf": 44,
+          "gc": 53,
+          "dg": -9,
+          "pts": 11
         },
         {
           "pos": 11,
@@ -8781,14 +8812,14 @@
           "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
-          "pj": 7,
-          "g": 7,
+          "pj": 8,
+          "g": 8,
           "e": 0,
           "p": 0,
-          "gf": 94,
-          "gc": 1,
-          "dg": 93,
-          "pts": 21
+          "gf": 120,
+          "gc": 2,
+          "dg": 118,
+          "pts": 24
         },
         {
           "pos": 2,
@@ -8796,14 +8827,14 @@
           "nombre": "F.S. Diagonal A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-          "pj": 7,
-          "g": 6,
+          "pj": 8,
+          "g": 7,
           "e": 0,
           "p": 1,
-          "gf": 48,
-          "gc": 20,
-          "dg": 28,
-          "pts": 18
+          "gf": 52,
+          "gc": 21,
+          "dg": 31,
+          "pts": 21
         },
         {
           "pos": 3,
@@ -8826,13 +8857,13 @@
           "nombre": "Futsala Villaverde",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "pj": 7,
+          "pj": 8,
           "g": 5,
           "e": 0,
-          "p": 2,
-          "gf": 36,
-          "gc": 26,
-          "dg": 10,
+          "p": 3,
+          "gf": 37,
+          "gc": 30,
+          "dg": 7,
           "pts": 15
         },
         {
@@ -8841,17 +8872,32 @@
           "nombre": "Sport Sala 12",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002481_escudo.jpg",
-          "pj": 7,
-          "g": 3,
+          "pj": 8,
+          "g": 4,
           "e": 0,
           "p": 4,
-          "gf": 23,
-          "gc": 28,
-          "dg": -5,
-          "pts": 9
+          "gf": 26,
+          "gc": 30,
+          "dg": -4,
+          "pts": 12
         },
         {
           "pos": 6,
+          "id": "26750663",
+          "nombre": "Futbol Sala Parla (FS)",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000004293_PARLA.jpg",
+          "pj": 8,
+          "g": 3,
+          "e": 0,
+          "p": 5,
+          "gf": 37,
+          "gc": 34,
+          "dg": 3,
+          "pts": 9
+        },
+        {
+          "pos": 7,
           "id": "27737683",
           "nombre": "Butarque Futsal-Hellotickets.Es",
           "nuestro": false,
@@ -8863,21 +8909,6 @@
           "gf": 22,
           "gc": 31,
           "dg": -9,
-          "pts": 9
-        },
-        {
-          "pos": 7,
-          "id": "26750663",
-          "nombre": "Futbol Sala Parla (FS)",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000004293_PARLA.jpg",
-          "pj": 7,
-          "g": 3,
-          "e": 0,
-          "p": 4,
-          "gf": 35,
-          "gc": 31,
-          "dg": 4,
           "pts": 9
         },
         {
@@ -8916,13 +8947,13 @@
           "nombre": "Aquila (FS)",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011747038_Imagen_1.png",
-          "pj": 7,
+          "pj": 8,
           "g": 0,
           "e": 0,
-          "p": 7,
-          "gf": 8,
-          "gc": 60,
-          "dg": -52,
+          "p": 8,
+          "gf": 9,
+          "gc": 86,
+          "dg": -77,
           "pts": 0
         }
       ],
@@ -8930,7 +8961,7 @@
     },
     {
       "titulo": "Benjamín 1ª Fase FS Grupo 4",
-      "jornada": 7,
+      "jornada": 8,
       "filas": [
         {
           "pos": 1,
@@ -8968,14 +8999,14 @@
           "nombre": "Futsala Pinto-Escuela Patri Chamorro A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
-          "pj": 7,
-          "g": 4,
+          "pj": 8,
+          "g": 5,
           "e": 1,
           "p": 2,
-          "gf": 40,
-          "gc": 16,
-          "dg": 24,
-          "pts": 13
+          "gf": 48,
+          "gc": 17,
+          "dg": 31,
+          "pts": 16
         },
         {
           "pos": 4,
@@ -8998,14 +9029,14 @@
           "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
-          "pj": 6,
-          "g": 2,
+          "pj": 7,
+          "g": 3,
           "e": 1,
           "p": 3,
-          "gf": 17,
-          "gc": 29,
-          "dg": -12,
-          "pts": 7
+          "gf": 34,
+          "gc": 30,
+          "dg": 4,
+          "pts": 10
         },
         {
           "pos": 6,
@@ -9043,13 +9074,13 @@
           "nombre": "El Valle (FS) C",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156607_Club_Deportivo_El_Valle_2022_4x.png",
-          "pj": 5,
+          "pj": 6,
           "g": 1,
           "e": 0,
-          "p": 4,
-          "gf": 23,
-          "gc": 46,
-          "dg": -23,
+          "p": 5,
+          "gf": 24,
+          "gc": 54,
+          "dg": -30,
           "pts": 3
         },
         {
@@ -9073,13 +9104,13 @@
           "nombre": "Futsala Villaverde",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "pj": 4,
+          "pj": 5,
           "g": 1,
           "e": 0,
-          "p": 3,
-          "gf": 9,
-          "gc": 34,
-          "dg": -25,
+          "p": 4,
+          "gf": 10,
+          "gc": 51,
+          "dg": -41,
           "pts": 3
         }
       ],
