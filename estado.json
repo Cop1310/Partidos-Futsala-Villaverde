@@ -234,34 +234,34 @@
      "pts": 29
     },
     {
-     "dg": 15,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
-     "g": 8,
-     "gc": 28,
-     "gf": 43,
-     "id": "21476533",
-     "nombre": "Agrupacion Auto-Escuela Simancas-Dynavin A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 10,
-     "pos": 2,
-     "pts": 24
-    },
-    {
-     "dg": 28,
+     "dg": 29,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
-     "g": 7,
-     "gc": 33,
-     "gf": 61,
+     "g": 8,
+     "gc": 34,
+     "gf": 63,
      "id": "21476719",
      "nombre": "Atletico Trabenco Zarzaquemada A",
      "nuestro": false,
      "p": 3,
+     "pj": 12,
+     "pos": 2,
+     "pts": 25
+    },
+    {
+     "dg": 14,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
+     "g": 8,
+     "gc": 31,
+     "gf": 45,
+     "id": "21476533",
+     "nombre": "Agrupacion Auto-Escuela Simancas-Dynavin A",
+     "nuestro": false,
+     "p": 3,
      "pj": 11,
      "pos": 3,
-     "pts": 22
+     "pts": 24
     },
     {
      "dg": 6,
@@ -294,6 +294,21 @@
      "pts": 19
     },
     {
+     "dg": 5,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011972491_eurosiris.png",
+     "g": 5,
+     "gc": 37,
+     "gf": 42,
+     "id": "17210303",
+     "nombre": "C.F.S. Eurosiris-Bingo las Vegas A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 12,
+     "pos": 6,
+     "pts": 18
+    },
+    {
      "dg": -6,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014271119_casco_antiguo.png",
@@ -305,23 +320,8 @@
      "nuestro": false,
      "p": 5,
      "pj": 12,
-     "pos": 6,
-     "pts": 17
-    },
-    {
-     "dg": -5,
-     "e": 4,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
-     "g": 4,
-     "gc": 44,
-     "gf": 39,
-     "id": "19128829",
-     "nombre": "Pinar de San Jose-Alcorcon A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 12,
      "pos": 7,
-     "pts": 16
+     "pts": 17
     },
     {
      "dg": -2,
@@ -339,19 +339,34 @@
      "pts": 16
     },
     {
-     "dg": 4,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011972491_eurosiris.png",
+     "dg": -5,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012146202_logoadop.png",
      "g": 4,
-     "gc": 35,
-     "gf": 39,
-     "id": "17210303",
-     "nombre": "C.F.S. Eurosiris-Bingo las Vegas A",
+     "gc": 55,
+     "gf": 50,
+     "id": "17146989",
+     "nombre": "Obispo Perello A",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
+     "pj": 12,
      "pos": 9,
-     "pts": 15
+     "pts": 16
+    },
+    {
+     "dg": -5,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
+     "g": 4,
+     "gc": 44,
+     "gf": 39,
+     "id": "19128829",
+     "nombre": "Pinar de San Jose-Alcorcon A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 12,
+     "pos": 10,
+     "pts": 16
     },
     {
      "dg": -26,
@@ -365,7 +380,7 @@
      "nuestro": false,
      "p": 6,
      "pj": 12,
-     "pos": 10,
+     "pos": 11,
      "pts": 14
     },
     {
@@ -380,36 +395,21 @@
      "nuestro": false,
      "p": 6,
      "pj": 11,
-     "pos": 11,
-     "pts": 13
-    },
-    {
-     "dg": -7,
-     "e": 4,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012146202_logoadop.png",
-     "g": 3,
-     "gc": 52,
-     "gf": 45,
-     "id": "17146989",
-     "nombre": "Obispo Perello A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 11,
      "pos": 12,
      "pts": 13
     },
     {
-     "dg": -12,
+     "dg": -14,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265533_rivas_futsal.png",
      "g": 4,
-     "gc": 50,
-     "gf": 38,
+     "gc": 55,
+     "gf": 41,
      "id": "17145583",
      "nombre": "Rivas Futsal-Youfirst Smart Finace",
      "nuestro": false,
-     "p": 6,
-     "pj": 10,
+     "p": 7,
+     "pj": 11,
      "pos": 13,
      "pts": 12
     },
@@ -444,17 +444,17 @@
      "pts": 10
     },
     {
-     "dg": -32,
+     "dg": -33,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155552_Escudo_Cde_La_Villa.png",
      "g": 1,
-     "gc": 60,
-     "gf": 28,
+     "gc": 62,
+     "gf": 29,
      "id": "19131991",
      "nombre": "La Villa Mostoles A",
      "nuestro": false,
-     "p": 9,
-     "pj": 11,
+     "p": 10,
+     "pj": 12,
      "pos": 16,
      "pts": 4
     }
@@ -465,19 +465,19 @@
   "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas": {
    "filas": [
     {
-     "dg": 29,
+     "dg": 30,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-     "g": 7,
-     "gc": 6,
-     "gf": 35,
+     "g": 8,
+     "gc": 11,
+     "gf": 41,
      "id": "24772220",
      "nombre": "F.S. Diagonal C",
      "nuestro": false,
      "p": 0,
-     "pj": 7,
+     "pj": 8,
      "pos": 1,
-     "pts": 21
+     "pts": 24
     },
     {
      "dg": 36,
@@ -510,6 +510,21 @@
      "pts": 14
     },
     {
+     "dg": 4,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
+     "g": 4,
+     "gc": 21,
+     "gf": 25,
+     "id": "21727163",
+     "nombre": "Futsala Villaverde B",
+     "nuestro": true,
+     "p": 2,
+     "pj": 8,
+     "pos": 4,
+     "pts": 14
+    },
+    {
      "dg": 0,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155576_ORIGINAL_VECTOR_1.png",
@@ -521,38 +536,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 8,
-     "pos": 4,
-     "pts": 14
-    },
-    {
-     "dg": 2,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155588_ESCUDO_INTERSALA_NEW.png",
-     "g": 4,
-     "gc": 14,
-     "gf": 16,
-     "id": "22071510",
-     "nombre": "Intersala Mostoles",
-     "nuestro": false,
-     "p": 3,
-     "pj": 7,
      "pos": 5,
-     "pts": 12
-    },
-    {
-     "dg": 0,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-     "g": 4,
-     "gc": 16,
-     "gf": 16,
-     "id": "26884014",
-     "nombre": "Fuenlabrada Futbol Sala (FS) B",
-     "nuestro": false,
-     "p": 3,
-     "pj": 7,
-     "pos": 6,
-     "pts": 12
+     "pts": 14
     },
     {
      "dg": 4,
@@ -566,36 +551,51 @@
      "nuestro": false,
      "p": 3,
      "pj": 8,
+     "pos": 6,
+     "pts": 13
+    },
+    {
+     "dg": 0,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
+     "g": 4,
+     "gc": 17,
+     "gf": 17,
+     "id": "26884014",
+     "nombre": "Fuenlabrada Futbol Sala (FS) B",
+     "nuestro": false,
+     "p": 3,
+     "pj": 8,
      "pos": 7,
      "pts": 13
     },
     {
-     "dg": 3,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-     "g": 3,
-     "gc": 17,
+     "dg": 1,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155588_ESCUDO_INTERSALA_NEW.png",
+     "g": 4,
+     "gc": 19,
      "gf": 20,
-     "id": "21727163",
-     "nombre": "Futsala Villaverde B",
-     "nuestro": true,
-     "p": 2,
-     "pj": 7,
+     "id": "22071510",
+     "nombre": "Intersala Mostoles",
+     "nuestro": false,
+     "p": 4,
+     "pj": 8,
      "pos": 8,
-     "pts": 11
+     "pts": 12
     },
     {
-     "dg": 3,
+     "dg": 2,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
      "g": 2,
-     "gc": 18,
-     "gf": 21,
+     "gc": 24,
+     "gf": 26,
      "id": "18949928",
      "nombre": "Andres Segovia-Mostoles",
      "nuestro": false,
-     "p": 1,
-     "pj": 7,
+     "p": 2,
+     "pj": 8,
      "pos": 9,
      "pts": 10
     },
@@ -631,18 +631,18 @@
     },
     {
      "dg": -8,
-     "e": 1,
+     "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014263030_Escudo_mostoles_sur_FS__1_.png",
      "g": 1,
-     "gc": 20,
-     "gf": 12,
+     "gc": 21,
+     "gf": 13,
      "id": "26752417",
      "nombre": "Mostoles Sur FS (FS)",
      "nuestro": false,
      "p": 5,
-     "pj": 7,
+     "pj": 8,
      "pos": 12,
-     "pts": 4
+     "pts": 5
     },
     {
      "dg": -31,
@@ -1466,45 +1466,45 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas": {
-    "actual": 9,
+    "actual": 10,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas": {
-    "actual": 12,
+    "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas": {
-    "actual": 8,
+    "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
-    "actual": 11,
+    "actual": 12,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas": {
-    "actual": 12,
+    "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26750017/grupo/28105968/jornadas": {
-    "actual": 8,
+    "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 9
    },
    "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas": {
-    "actual": 8,
+    "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 9
    }
   },
@@ -2972,7 +2972,10 @@
     "18456762",
     "FUTSALA VILLAVERDE 'B'"
    ],
-   "pos": null,
+   "pos": [
+    10,
+    12
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas",
    "visitante": [
@@ -4888,7 +4891,10 @@
     "18788907",
     "DON P'ALPIE ARANJUEZ F.S.- CAFETERIA LA TACITA"
    ],
-   "pos": null,
+   "pos": [
+    14,
+    8
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas",
    "visitante": [
@@ -6714,7 +6720,10 @@
     "17146979",
     "A.D. ALCORCON F.S. 'B'"
    ],
-   "pos": null,
+   "pos": [
+    2,
+    6
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
    "visitante": [
@@ -7853,7 +7862,10 @@
     "18378875",
     "F.S. DIAGONAL 'A'"
    ],
-   "pos": null,
+   "pos": [
+    10,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas",
    "visitante": [
@@ -8939,7 +8951,10 @@
     "26750663",
     "FUTBOL SALA PARLA (FS)"
    ],
-   "pos": null,
+   "pos": [
+    7,
+    4
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750017/grupo/28105968/jornadas",
    "visitante": [
@@ -9526,7 +9541,10 @@
     "24800380",
     "CDE SPORT LATINA - EM ALUCHE FS"
    ],
-   "pos": null,
+   "pos": [
+    4,
+    10
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas",
    "visitante": [
@@ -10135,7 +10153,10 @@
     "19361375",
     "C.D.E. SAN JOSE DE VALDERAS - VALDERAS F.S. 'B'"
    ],
-   "pos": null,
+   "pos": [
+    5,
+    4
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas",
    "visitante": [
