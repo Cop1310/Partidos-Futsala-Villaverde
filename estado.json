@@ -250,18 +250,18 @@
     },
     {
      "dg": 14,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
      "g": 8,
-     "gc": 31,
-     "gf": 45,
+     "gc": 36,
+     "gf": 50,
      "id": "21476533",
      "nombre": "Agrupacion Auto-Escuela Simancas-Dynavin A",
      "nuestro": false,
      "p": 3,
-     "pj": 11,
+     "pj": 12,
      "pos": 3,
-     "pts": 24
+     "pts": 25
     },
     {
      "dg": 6,
@@ -400,18 +400,18 @@
     },
     {
      "dg": -14,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265533_rivas_futsal.png",
      "g": 4,
-     "gc": 55,
-     "gf": 41,
+     "gc": 60,
+     "gf": 46,
      "id": "17145583",
      "nombre": "Rivas Futsal-Youfirst Smart Finace",
      "nuestro": false,
      "p": 7,
-     "pj": 11,
+     "pj": 12,
      "pos": 13,
-     "pts": 12
+     "pts": 13
     },
     {
      "dg": -6,
@@ -6686,6 +6686,96 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000002986_Logo.jpg",
    "fecha": "2026-12-13",
+   "goles": [
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "RUBEN MARTIN LOPEZ",
+     "lado": "visitante",
+     "minuto": 3,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "GONZALO MORENO GARCIA",
+     "lado": "visitante",
+     "minuto": 7,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "RUBEN MARTIN LOPEZ",
+     "lado": "visitante",
+     "minuto": 21,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "GONZALO MORENO GARCIA",
+     "lado": "visitante",
+     "minuto": 24,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "CARLOS FERNANDEZ RUBIO",
+     "lado": "visitante",
+     "minuto": 25,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "RUBEN MARTIN LOPEZ",
+     "lado": "visitante",
+     "minuto": 29,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "MARC AGUILERA VALLEJO",
+     "lado": "visitante",
+     "minuto": 32,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "JUAN JOSE CARRASCO BALLESTERO",
+     "lado": "visitante",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "MARC AGUILERA VALLEJO",
+     "lado": "visitante",
+     "minuto": 37,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "ANDER CAZALILLA GALLARDO",
+     "lado": "visitante",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "INTER FUTBOL SALA - JP FINANCIAL 'B'",
+     "jugador": "MARC AGUILERA VALLEJO",
+     "lado": "visitante",
+     "minuto": 39,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
    "hora": "14:20",
    "jornada": 12,
@@ -6700,6 +6790,15 @@
    "resultado": [
     0,
     11
+   ],
+   "tarjetas": [
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "CARLOS OTERO SIERRA",
+     "lado": "local",
+     "minuto": 17,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
    "visitante": [
@@ -7831,6 +7930,88 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012160800_Escudo_bueno.png",
    "fecha": "2026-12-13",
+   "goles": [
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "RAQUEL PASTOR VIDAL",
+     "lado": "local",
+     "minuto": 5,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "LAURA CORONEL PEREZ JUANA",
+     "lado": "local",
+     "minuto": 7,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "local",
+     "minuto": 13,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "local",
+     "minuto": 20,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "local",
+     "minuto": 26,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
+     "lado": "local",
+     "minuto": 27,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "RAQUEL PASTOR VIDAL",
+     "lado": "local",
+     "minuto": 29,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "LUCÍA BUSTOS GÓMEZ",
+     "lado": "local",
+     "minuto": 33,
+     "penalti": true,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "RAQUEL PASTOR VIDAL",
+     "lado": "local",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CFS ARTILLEROS MORATALAZ",
+     "jugador": "VERONICA SALCEDO GONZALEZ",
+     "lado": "visitante",
+     "minuto": 36,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Femenino FS Grupo Único",
    "hora": "19:30",
    "jornada": 9,
@@ -7842,7 +8023,11 @@
     4,
     14
    ],
-   "resultado": null,
+   "resultado": [
+    9,
+    1
+   ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas",
    "visitante": [
     "18456455",
@@ -8917,6 +9102,48 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "LEONIDAS PIZARRO SANCHO",
+     "lado": "visitante",
+     "minuto": 6,
+     "penalti": false,
+     "propia": true
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "DANIEL PLA RUIZ",
+     "lado": "local",
+     "minuto": 37,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "DAVID OLIVERA QUILES",
+     "lado": "visitante",
+     "minuto": 8,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "DAVID AARON GARCIA TARA",
+     "lado": "visitante",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "ERIC NAVARRO CASTREJO",
+     "lado": "visitante",
+     "minuto": 44,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Alevín 1ª Fase FS Grupo 4",
    "hora": "16:00",
    "jornada": 8,
@@ -8932,6 +9159,7 @@
     1,
     4
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750017/grupo/28105968/jornadas",
    "visitante": [
     "17271080",
@@ -9535,7 +9763,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-19",
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
-   "hora": null,
+   "hora": "15:00",
    "jornada": 9,
    "local": [
     "24800380",
@@ -10275,7 +10503,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-19",
    "grupo": "Primera Juvenil FS Grupo 5",
-   "hora": null,
+   "hora": "18:15",
    "jornada": 9,
    "local": [
     "19361375",
