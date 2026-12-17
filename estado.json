@@ -1329,6 +1329,21 @@
      "pts": 20
     },
     {
+     "dg": 20,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg",
+     "g": 6,
+     "gc": 23,
+     "gf": 43,
+     "id": "24800380",
+     "nombre": "Sport Latina-Em Aluche FS",
+     "nuestro": false,
+     "p": 2,
+     "pj": 8,
+     "pos": 3,
+     "pts": 18
+    },
+    {
      "dg": 31,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
@@ -1340,23 +1355,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 8,
-     "pos": 3,
-     "pts": 16
-    },
-    {
-     "dg": 16,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg",
-     "g": 5,
-     "gc": 18,
-     "gf": 34,
-     "id": "24800380",
-     "nombre": "Sport Latina-Em Aluche FS",
-     "nuestro": false,
-     "p": 2,
-     "pj": 7,
      "pos": 4,
-     "pts": 15
+     "pts": 16
     },
     {
      "dg": 4,
@@ -1419,17 +1419,17 @@
      "pts": 4
     },
     {
-     "dg": -30,
+     "dg": -34,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012156607_Club_Deportivo_El_Valle_2022_4x.png",
      "g": 1,
-     "gc": 54,
-     "gf": 24,
+     "gc": 63,
+     "gf": 29,
      "id": "26745921",
      "nombre": "El Valle (FS) C",
      "nuestro": false,
-     "p": 5,
-     "pj": 6,
+     "p": 6,
+     "pj": 7,
      "pos": 9,
      "pts": 3
     },
@@ -9408,6 +9408,152 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
    "fecha": "2026-12-15",
+   "goles": [
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "DAKIR AKASBI TACHFIN",
+     "lado": "local",
+     "minuto": 30,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "KYLIAN ALONSO GALVEZ",
+     "lado": "visitante",
+     "minuto": 5,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "VICENTE MARTIN DEL BURGO BUITRAGO",
+     "lado": "visitante",
+     "minuto": 7,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "VICENTE MARTIN DEL BURGO BUITRAGO",
+     "lado": "visitante",
+     "minuto": 7,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ASIER JIMENEZ VALLE",
+     "lado": "visitante",
+     "minuto": 8,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "DIEGO MENCIAS SOTO",
+     "lado": "visitante",
+     "minuto": 11,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "DIEGO MENCIAS SOTO",
+     "lado": "visitante",
+     "minuto": 12,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ASIER JIMENEZ VALLE",
+     "lado": "visitante",
+     "minuto": 17,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "LUCAS RODRIGUEZ REDONDO",
+     "lado": "visitante",
+     "minuto": 18,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ASIER JIMENEZ VALLE",
+     "lado": "visitante",
+     "minuto": 19,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "LUKA CANDELAS REDONDO",
+     "lado": "visitante",
+     "minuto": 20,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "LUCAS RODRIGUEZ REDONDO",
+     "lado": "visitante",
+     "minuto": 26,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ANGEL JIMENEZ VALLE",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ALEX ARRIBAS PEREZ",
+     "lado": "visitante",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "VICENTE MARTIN DEL BURGO BUITRAGO",
+     "lado": "visitante",
+     "minuto": 45,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ANDRES DIAZ PASTOR",
+     "lado": "visitante",
+     "minuto": 45,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ALEX ARRIBAS PEREZ",
+     "lado": "visitante",
+     "minuto": 48,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "MRB F.S. MOSTOLES - CIUDAD DE MOSTOLES 'B'",
+     "jugador": "ASIER JIMENEZ VALLE",
+     "lado": "visitante",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
    "hora": "18:00",
    "jornada": 3,
@@ -9419,7 +9565,11 @@
     7,
     4
    ],
-   "resultado": null,
+   "resultado": [
+    1,
+    17
+   ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas",
    "visitante": [
     "17149558",
@@ -9770,7 +9920,7 @@
     "CDE SPORT LATINA - EM ALUCHE FS"
    ],
    "pos": [
-    4,
+    3,
     10
    ],
    "resultado": null,
