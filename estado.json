@@ -9582,6 +9582,72 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012156607_Club_Deportivo_El_Valle_2022_4x.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-16",
+   "goles": [
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "MIKEL PORTILLO ARRIBAS",
+     "lado": "local",
+     "minuto": 3,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "MIKEL PORTILLO ARRIBAS",
+     "lado": "local",
+     "minuto": 9,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "FERNANDO BARRANTES LAZCANO",
+     "lado": "local",
+     "minuto": 10,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "MIKEL PORTILLO ARRIBAS",
+     "lado": "local",
+     "minuto": 11,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "MIKEL PORTILLO ARRIBAS",
+     "lado": "local",
+     "minuto": 31,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D.E. EL VALLE (FS) 'C'",
+     "jugador": "ALEJANDRO BETETA RUIZ",
+     "lado": "local",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "IKER PEREZ FERNÁNDEZ DE MERA",
+     "lado": "visitante",
+     "minuto": 28,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "BRUNO ALVAREZ MACIEL",
+     "lado": "visitante",
+     "minuto": 44,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
    "hora": "19:30",
    "jornada": 4,
@@ -9593,7 +9659,11 @@
     9,
     8
    ],
-   "resultado": null,
+   "resultado": [
+    6,
+    2
+   ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas",
    "visitante": [
     "26731723",
