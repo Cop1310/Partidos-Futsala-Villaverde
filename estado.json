@@ -3,19 +3,19 @@
   "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas": {
    "filas": [
     {
-     "dg": 37,
+     "dg": 40,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011900787_Aguila_Alcalde_FSF_trazo_negro.jpg",
-     "g": 8,
-     "gc": 10,
-     "gf": 47,
+     "g": 9,
+     "gc": 11,
+     "gf": 51,
      "id": "24236688",
      "nombre": "F.S.F. Mostoles B",
      "nuestro": false,
      "p": 1,
-     "pj": 9,
+     "pj": 10,
      "pos": 1,
-     "pts": 24
+     "pts": 27
     },
     {
      "dg": 20,
@@ -93,19 +93,19 @@
      "pts": 15
     },
     {
-     "dg": 3,
+     "dg": 7,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
-     "g": 4,
-     "gc": 25,
-     "gf": 28,
+     "g": 5,
+     "gc": 28,
+     "gf": 35,
      "id": "21476536",
      "nombre": "Agrupacion Auto-Escuela Simancas",
      "nuestro": false,
      "p": 4,
-     "pj": 8,
+     "pj": 9,
      "pos": 7,
-     "pts": 12
+     "pts": 15
     },
     {
      "dg": -2,
@@ -123,17 +123,17 @@
      "pts": 12
     },
     {
-     "dg": -2,
+     "dg": -5,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155442_escudo_torrejon_FIVE_PLAY_sala.jpg",
      "g": 4,
-     "gc": 27,
-     "gf": 25,
+     "gc": 31,
+     "gf": 26,
      "id": "17145541",
      "nombre": "Torrejon Sala Five Play- Dominos Pizza",
      "nuestro": false,
-     "p": 5,
-     "pj": 9,
+     "p": 6,
+     "pj": 10,
      "pos": 9,
      "pts": 12
     },
@@ -153,17 +153,17 @@
      "pts": 10
     },
     {
-     "dg": -15,
+     "dg": -19,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155441_ALARO_FC.png",
      "g": 3,
-     "gc": 28,
-     "gf": 13,
+     "gc": 35,
+     "gf": 16,
      "id": "18730009",
      "nombre": "Alaro Deportiva A",
      "nuestro": false,
-     "p": 5,
-     "pj": 9,
+     "p": 6,
+     "pj": 10,
      "pos": 11,
      "pts": 10
     },
@@ -234,17 +234,17 @@
      "pts": 32
     },
     {
-     "dg": 14,
+     "dg": 13,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011024048_escudo.jpg",
      "g": 8,
-     "gc": 36,
-     "gf": 50,
+     "gc": 40,
+     "gf": 53,
      "id": "21476533",
      "nombre": "Agrupacion Auto-Escuela Simancas-Dynavin A",
      "nuestro": false,
-     "p": 3,
-     "pj": 12,
+     "p": 4,
+     "pj": 13,
      "pos": 2,
      "pts": 25
     },
@@ -324,6 +324,21 @@
      "pts": 17
     },
     {
+     "dg": 6,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
+     "g": 5,
+     "gc": 40,
+     "gf": 46,
+     "id": "18439661",
+     "nombre": "Club Arganda Futsal-Albero-Mudanzas Segoviana A",
+     "nuestro": false,
+     "p": 6,
+     "pj": 12,
+     "pos": 8,
+     "pts": 16
+    },
+    {
      "dg": -2,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
@@ -335,7 +350,7 @@
      "nuestro": true,
      "p": 6,
      "pj": 12,
-     "pos": 8,
+     "pos": 9,
      "pts": 16
     },
     {
@@ -350,7 +365,7 @@
      "nuestro": false,
      "p": 4,
      "pj": 12,
-     "pos": 9,
+     "pos": 10,
      "pts": 16
     },
     {
@@ -365,7 +380,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 13,
-     "pos": 10,
+     "pos": 11,
      "pts": 16
     },
     {
@@ -380,23 +395,8 @@
      "nuestro": false,
      "p": 6,
      "pj": 12,
-     "pos": 11,
-     "pts": 14
-    },
-    {
-     "dg": 5,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
-     "g": 4,
-     "gc": 37,
-     "gf": 42,
-     "id": "18439661",
-     "nombre": "Club Arganda Futsal-Albero-Mudanzas Segoviana A",
-     "nuestro": false,
-     "p": 6,
-     "pj": 11,
      "pos": 12,
-     "pts": 13
+     "pts": 14
     },
     {
      "dg": -16,
@@ -912,6 +912,21 @@
      "pts": 39
     },
     {
+     "dg": 16,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
+     "g": 9,
+     "gc": 52,
+     "gf": 68,
+     "id": "18613591",
+     "nombre": "Futsala Pinto-Escuela Patri Chamorro A",
+     "nuestro": false,
+     "p": 3,
+     "pj": 13,
+     "pos": 2,
+     "pts": 28
+    },
+    {
      "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
@@ -923,8 +938,23 @@
      "nuestro": false,
      "p": 4,
      "pj": 13,
-     "pos": 2,
+     "pos": 3,
      "pts": 27
+    },
+    {
+     "dg": 35,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002986_Logo.jpg",
+     "g": 8,
+     "gc": 35,
+     "gf": 70,
+     "id": "17148793",
+     "nombre": "Inter Futbol Sala-Jp Financial B",
+     "nuestro": false,
+     "p": 2,
+     "pj": 12,
+     "pos": 4,
+     "pts": 26
     },
     {
      "dg": 36,
@@ -938,38 +968,8 @@
      "nuestro": false,
      "p": 3,
      "pj": 12,
-     "pos": 3,
-     "pts": 25
-    },
-    {
-     "dg": 13,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003683_futsala_pinto.jpg",
-     "g": 8,
-     "gc": 47,
-     "gf": 60,
-     "id": "18613591",
-     "nombre": "Futsala Pinto-Escuela Patri Chamorro A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 12,
-     "pos": 4,
-     "pts": 25
-    },
-    {
-     "dg": 33,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002986_Logo.jpg",
-     "g": 7,
-     "gc": 32,
-     "gf": 65,
-     "id": "17148793",
-     "nombre": "Inter Futbol Sala-Jp Financial B",
-     "nuestro": false,
-     "p": 2,
-     "pj": 11,
      "pos": 5,
-     "pts": 23
+     "pts": 25
     },
     {
      "dg": 5,
@@ -1002,17 +1002,17 @@
      "pts": 20
     },
     {
-     "dg": -2,
+     "dg": -5,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012159118_EscudoVectorizado_PNG.png",
      "g": 6,
-     "gc": 60,
-     "gf": 58,
+     "gc": 68,
+     "gf": 63,
      "id": "17145520",
      "nombre": "A.D.Escurialense",
      "nuestro": false,
-     "p": 5,
-     "pj": 12,
+     "p": 6,
+     "pj": 13,
      "pos": 8,
      "pts": 19
     },
@@ -1032,17 +1032,17 @@
      "pts": 17
     },
     {
-     "dg": -8,
+     "dg": -10,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265563_escudo_udrb_nuevo_dtf.png",
      "g": 5,
-     "gc": 59,
-     "gf": 51,
+     "gc": 64,
+     "gf": 54,
      "id": "17145361",
      "nombre": "Union Deportiva las Rozas Boadilla-Ast Tcnet",
      "nuestro": false,
-     "p": 6,
-     "pj": 12,
+     "p": 7,
+     "pj": 13,
      "pos": 10,
      "pts": 16
     },
