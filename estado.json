@@ -18,6 +18,21 @@
      "pts": 24
     },
     {
+     "dg": 20,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
+     "g": 7,
+     "gc": 23,
+     "gf": 43,
+     "id": "18694124",
+     "nombre": "Futsala Villaverde",
+     "nuestro": true,
+     "p": 2,
+     "pj": 10,
+     "pos": 2,
+     "pts": 22
+    },
+    {
      "dg": 13,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003259_escudo_sanfer_web.jpg",
@@ -29,7 +44,7 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 2,
+     "pos": 3,
      "pts": 21
     },
     {
@@ -44,23 +59,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 3,
-     "pts": 21
-    },
-    {
-     "dg": 19,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-     "g": 6,
-     "gc": 19,
-     "gf": 38,
-     "id": "18694124",
-     "nombre": "Futsala Villaverde",
-     "nuestro": true,
-     "p": 2,
-     "pj": 9,
      "pos": 4,
-     "pts": 19
+     "pts": 21
     },
     {
      "dg": 7,
@@ -108,17 +108,17 @@
      "pts": 12
     },
     {
-     "dg": -1,
+     "dg": -2,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
      "g": 4,
-     "gc": 28,
-     "gf": 27,
+     "gc": 33,
+     "gf": 31,
      "id": "18378875",
      "nombre": "F.S. Diagonal A",
      "nuestro": false,
-     "p": 5,
-     "pj": 9,
+     "p": 6,
+     "pj": 10,
      "pos": 8,
      "pts": 12
     },
@@ -213,25 +213,25 @@
      "pts": 0
     }
    ],
-   "jornada": 9,
+   "jornada": 10,
    "titulo": "Primera División Autonómica Femenino FS Grupo Único"
   },
   "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas": {
    "filas": [
     {
-     "dg": 43,
+     "dg": 44,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-     "g": 9,
-     "gc": 31,
-     "gf": 74,
+     "g": 10,
+     "gc": 34,
+     "gf": 78,
      "id": "18378416",
      "nombre": "F.S. Diagonal A",
      "nuestro": false,
      "p": 0,
-     "pj": 11,
+     "pj": 12,
      "pos": 1,
-     "pts": 29
+     "pts": 32
     },
     {
      "dg": 14,
@@ -264,19 +264,19 @@
      "pts": 25
     },
     {
-     "dg": 6,
-     "e": 4,
+     "dg": 8,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
-     "g": 6,
-     "gc": 40,
-     "gf": 46,
+     "g": 7,
+     "gc": 41,
+     "gf": 49,
      "id": "18728976",
      "nombre": "Andres Segovia-Mostoles A",
      "nuestro": false,
      "p": 3,
      "pj": 13,
      "pos": 4,
-     "pts": 22
+     "pts": 24
     },
     {
      "dg": 6,
@@ -324,21 +324,6 @@
      "pts": 17
     },
     {
-     "dg": -5,
-     "e": 5,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
-     "g": 4,
-     "gc": 46,
-     "gf": 41,
-     "id": "19128829",
-     "nombre": "Pinar de San Jose-Alcorcon A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 13,
-     "pos": 8,
-     "pts": 17
-    },
-    {
      "dg": -2,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
@@ -350,7 +335,7 @@
      "nuestro": true,
      "p": 6,
      "pj": 12,
-     "pos": 9,
+     "pos": 8,
      "pts": 16
     },
     {
@@ -365,6 +350,21 @@
      "nuestro": false,
      "p": 4,
      "pj": 12,
+     "pos": 9,
+     "pts": 16
+    },
+    {
+     "dg": -7,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
+     "g": 4,
+     "gc": 49,
+     "gf": 42,
+     "id": "19128829",
+     "nombre": "Pinar de San Jose-Alcorcon A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 13,
      "pos": 10,
      "pts": 16
     },
@@ -429,17 +429,17 @@
      "pts": 12
     },
     {
-     "dg": -11,
+     "dg": -12,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014263027_8370_sporting_las_aguilas.png",
      "g": 2,
-     "gc": 52,
-     "gf": 41,
+     "gc": 56,
+     "gf": 44,
      "id": "19115935",
      "nombre": "Sporting las Aguilas de Madrid-Parisat A",
      "nuestro": false,
-     "p": 6,
-     "pj": 12,
+     "p": 7,
+     "pj": 13,
      "pos": 15,
      "pts": 10
     },
@@ -585,19 +585,19 @@
      "pts": 12
     },
     {
-     "dg": 2,
+     "dg": 4,
      "e": 4,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012166880_ESCUDO_ORIGINAL_FONDO_BLANCO.png",
-     "g": 2,
-     "gc": 24,
-     "gf": 26,
+     "g": 3,
+     "gc": 28,
+     "gf": 32,
      "id": "18949928",
      "nombre": "Andres Segovia-Mostoles",
      "nuestro": false,
      "p": 2,
-     "pj": 8,
+     "pj": 9,
      "pos": 9,
-     "pts": 10
+     "pts": 13
     },
     {
      "dg": -9,
@@ -615,17 +615,17 @@
      "pts": 9
     },
     {
-     "dg": -19,
+     "dg": -21,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
      "g": 2,
-     "gc": 28,
-     "gf": 9,
+     "gc": 34,
+     "gf": 13,
      "id": "27561905",
      "nombre": "Futsal Pinto (FS) B",
      "nuestro": false,
-     "p": 6,
-     "pj": 8,
+     "p": 7,
+     "pj": 9,
      "pos": 11,
      "pts": 6
     },
@@ -681,19 +681,19 @@
   "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
    "filas": [
     {
-     "dg": 24,
+     "dg": 27,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011730007_ESCUDO_OFICIAL_ok.png",
-     "g": 10,
-     "gc": 31,
-     "gf": 55,
+     "g": 11,
+     "gc": 35,
+     "gf": 62,
      "id": "17151976",
      "nombre": "Club C.F.S. el Alamo B",
      "nuestro": false,
      "p": 1,
-     "pj": 11,
+     "pj": 12,
      "pos": 1,
-     "pts": 30
+     "pts": 33
     },
     {
      "dg": 23,
@@ -756,19 +756,19 @@
      "pts": 18
     },
     {
-     "dg": 1,
+     "dg": -10,
      "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014271119_casco_antiguo.png",
-     "g": 4,
-     "gc": 42,
-     "gf": 43,
-     "id": "17145360",
-     "nombre": "Casco Antiguo Carabanchel B",
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265590_brunete.png",
+     "g": 5,
+     "gc": 55,
+     "gf": 45,
+     "id": "18583719",
+     "nombre": "Escuela Deportiva Brunete",
      "nuestro": false,
      "p": 6,
-     "pj": 11,
+     "pj": 12,
      "pos": 6,
-     "pts": 13
+     "pts": 16
     },
     {
      "dg": -1,
@@ -786,18 +786,33 @@
      "pts": 13
     },
     {
-     "dg": -15,
+     "dg": -4,
      "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265590_brunete.png",
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014271119_casco_antiguo.png",
      "g": 4,
-     "gc": 53,
-     "gf": 38,
-     "id": "18583719",
-     "nombre": "Escuela Deportiva Brunete",
+     "gc": 49,
+     "gf": 45,
+     "id": "17145360",
+     "nombre": "Casco Antiguo Carabanchel B",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 8,
+     "pts": 13
+    },
+    {
+     "dg": -4,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
+     "g": 3,
+     "gc": 50,
+     "gf": 46,
+     "id": "21476720",
+     "nombre": "Atletico Trabenco Zarzaquemada B",
+     "nuestro": false,
+     "p": 5,
+     "pj": 12,
+     "pos": 9,
      "pts": 13
     },
     {
@@ -812,51 +827,36 @@
      "nuestro": false,
      "p": 7,
      "pj": 11,
-     "pos": 9,
+     "pos": 10,
      "pts": 12
     },
     {
-     "dg": -9,
+     "dg": -12,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 3,
-     "gc": 53,
-     "gf": 44,
+     "gc": 58,
+     "gf": 46,
      "id": "18456762",
      "nombre": "Futsala Villaverde B",
      "nuestro": true,
-     "p": 5,
-     "pj": 10,
-     "pos": 10,
+     "p": 6,
+     "pj": 11,
+     "pos": 11,
      "pts": 11
     },
     {
-     "dg": -7,
-     "e": 4,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
-     "g": 2,
-     "gc": 48,
-     "gf": 41,
-     "id": "21476720",
-     "nombre": "Atletico Trabenco Zarzaquemada B",
-     "nuestro": false,
-     "p": 5,
-     "pj": 11,
-     "pos": 11,
-     "pts": 10
-    },
-    {
-     "dg": -16,
+     "dg": -19,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012153384_Escudo_Color__14_.png",
      "g": 2,
-     "gc": 63,
-     "gf": 47,
+     "gc": 70,
+     "gf": 51,
      "id": "21445298",
      "nombre": "Andel-Centro Educativo",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 12,
      "pts": 9
     },
@@ -1047,6 +1047,21 @@
      "pts": 16
     },
     {
+     "dg": -19,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003686_ciudad_de_torrejon.jpg",
+     "g": 4,
+     "gc": 59,
+     "gf": 40,
+     "id": "17210272",
+     "nombre": "E.F.S. Ciudad de Torrejon-Redpiso Torrejon A",
+     "nuestro": false,
+     "p": 7,
+     "pj": 13,
+     "pos": 11,
+     "pts": 14
+    },
+    {
      "dg": -16,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265533_rivas_futsal.png",
@@ -1058,23 +1073,8 @@
      "nuestro": false,
      "p": 8,
      "pj": 13,
-     "pos": 11,
-     "pts": 13
-    },
-    {
-     "dg": -20,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003686_ciudad_de_torrejon.jpg",
-     "g": 3,
-     "gc": 56,
-     "gf": 36,
-     "id": "17210272",
-     "nombre": "E.F.S. Ciudad de Torrejon-Redpiso Torrejon A",
-     "nuestro": false,
-     "p": 7,
-     "pj": 12,
      "pos": 12,
-     "pts": 11
+     "pts": 13
     },
     {
      "dg": -23,
@@ -1092,17 +1092,17 @@
      "pts": 10
     },
     {
-     "dg": -33,
+     "dg": -34,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258150_ESC_C.D._DOSA__1_.png",
      "g": 3,
-     "gc": 77,
-     "gf": 44,
+     "gc": 81,
+     "gf": 47,
      "id": "21492126",
      "nombre": "Dosa",
      "nuestro": false,
-     "p": 9,
-     "pj": 12,
+     "p": 10,
+     "pj": 13,
      "pos": 14,
      "pts": 9
     },
@@ -1173,21 +1173,6 @@
      "pts": 24
     },
     {
-     "dg": 15,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-     "g": 6,
-     "gc": 32,
-     "gf": 47,
-     "id": "25048394",
-     "nombre": "Futsala Villaverde",
-     "nuestro": true,
-     "p": 3,
-     "pj": 9,
-     "pos": 3,
-     "pts": 18
-    },
-    {
      "dg": 14,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
@@ -1199,6 +1184,21 @@
      "nuestro": false,
      "p": 2,
      "pj": 8,
+     "pos": 3,
+     "pts": 18
+    },
+    {
+     "dg": 15,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
+     "g": 6,
+     "gc": 32,
+     "gf": 47,
+     "id": "25048394",
+     "nombre": "Futsala Villaverde",
+     "nuestro": true,
+     "p": 3,
+     "pj": 9,
      "pos": 4,
      "pts": 18
     },
@@ -1293,7 +1293,7 @@
      "pts": 0
     }
    ],
-   "jornada": 8,
+   "jornada": 9,
    "titulo": "Alevín 1ª Fase FS Grupo 4"
   },
   "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas": {
@@ -1468,43 +1468,43 @@
    "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas": {
     "actual": 10,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738221/grupo/26771028/jornadas": {
     "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26738228/grupo/28123215/jornadas": {
     "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas": {
     "actual": 12,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 26
    },
    "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas": {
     "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26750017/grupo/28105968/jornadas": {
     "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 9
    },
    "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas": {
     "actual": 9,
     "cursor": null,
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-20",
     "total": 9
    }
   },
@@ -2965,6 +2965,64 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011037990_Escudo_nuevo_2_colores.jpg",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "RUBEN SIMON SAAVEDRA",
+     "lado": "local",
+     "minuto": 9,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "GONZALO ORTIZ PEÑA",
+     "lado": "local",
+     "minuto": 27,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "FRANCISCO RODRIGUEZ MAROTO",
+     "lado": "visitante",
+     "minuto": 1,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "DAVID ESCOBAR GONZALEZ",
+     "lado": "visitante",
+     "minuto": 2,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "FRANCISCO RODRIGUEZ MAROTO",
+     "lado": "visitante",
+     "minuto": 25,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "VICTOR MARTIN GUIRADO",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "IVAN BARDERA DEBOXO",
+     "lado": "visitante",
+     "minuto": 39,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Aficionado FS Grupo 1",
    "hora": "18:30",
    "jornada": 12,
@@ -2976,7 +3034,61 @@
     10,
     11
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    5
+   ],
+   "tarjetas": [
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "RAFAEL ALGABA DOMINGUEZ",
+     "lado": "local",
+     "minuto": 25,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "ALBERTO PALACIOS PEON",
+     "lado": "local",
+     "minuto": 31,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "IZAN GONZALEZ BLAZQUEZ",
+     "lado": "local",
+     "minuto": 31,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'B'",
+     "jugador": "ALBERTO PALACIOS PEON",
+     "lado": "local",
+     "minuto": 32,
+     "tipo": "roja"
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "JORGE NAVAS ROLDAN",
+     "lado": "visitante",
+     "minuto": 25,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "VICTOR MARTIN GUIRADO",
+     "lado": "visitante",
+     "minuto": 32,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ATLETICO TRABENCO ZARZAQUEMADA 'B'",
+     "jugador": "IVAN BARDERA DEBOXO",
+     "lado": "visitante",
+     "minuto": 39,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738243/grupo/26738244/jornadas",
    "visitante": [
     "21476720",
@@ -8040,6 +8152,80 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "YOLANDA BENITO TRUJILLO",
+     "lado": "local",
+     "minuto": 3,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "CARMEN HERRERO CABRERO",
+     "lado": "local",
+     "minuto": 16,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "MARIA MORENO GOMEZ",
+     "lado": "local",
+     "minuto": 28,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "F.S. DIAGONAL 'A'",
+     "jugador": "CLARA OLMO HERNANDEZ",
+     "lado": "local",
+     "minuto": 6,
+     "penalti": false,
+     "propia": true
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "RAQUEL PASTOR VIDAL",
+     "lado": "visitante",
+     "minuto": 24,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
+     "lado": "visitante",
+     "minuto": 30,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "MARIA DEL CARMEN DE INES CARAMAZANA",
+     "lado": "visitante",
+     "minuto": 36,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "visitante",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Femenino FS Grupo Único",
    "hora": "17:45",
    "jornada": 10,
@@ -8051,7 +8237,19 @@
     8,
     4
    ],
-   "resultado": null,
+   "resultado": [
+    4,
+    5
+   ],
+   "tarjetas": [
+    {
+     "equipo": "FUTSALA VILLAVERDE",
+     "jugador": "SOFIA FERNANDEZ NIETO",
+     "lado": "visitante",
+     "minuto": 12,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738218/grupo/26738219/jornadas",
    "visitante": [
     "18694124",
