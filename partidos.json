@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20 12:19",
+  "generado": "2026-12-20 16:02",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Benjamín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Col. Escuelas Pias Carabanchel\n⚽ *(3º)* Sport Latina-Em Aluche FS - *(10º)* *_Futsala Villaverde_*\n\n⏰ *16:00h* - Alevín 1ª Fase FS Grupo 4\n📌 _Jornada 9_\n📍 Pabellón: Parla - P.M. la Cantueña\n⚽ *(7º)* Futbol Sala Parla (FS) - *(4º)* *_Futsala Villaverde_*\n\n⏰ *17:45h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 10_\n📍 Pabellón: Parla - P.M. el Nido\n⚽ *(8º)* F.S. Diagonal A - *(4º)* *_Futsala Villaverde_*\n\n⏰ *18:15h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 9_\n📍 Pabellón: Alcorcon - P.M. Santo Domingo Pista 7\n⚽ *(5º)* San Jose de Valderas-Valderas F.S. B - *(4º)* *_Futsala Villaverde B_*\n\n⏰ *18:30h* - Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 12_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(10º)* *_Futsala Villaverde B_* - *(11º)* Atletico Trabenco Zarzaquemada B\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 20/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *17:15h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 13_\n📍 Pabellón: Alcorcon - P.M. M-4 Mª Jose Calero\n⚽ *(2º)* Alcorcon F.S. B - *(6º)* *_Futsala Villaverde A_*\n\n⏰ *19:00h* - Tercera División FS Grupo 3\n📌 _Jornada 13_\n📍 Pabellón: Aranjuez - P.M. Agustin Marañon\n⚽ *(14º)* Don P'Alpie Aranjuez F.S.- Cafeteria la Tacita - *(8º)* *_Futsala Villaverde A_*",
@@ -7170,7 +7170,128 @@
             15,
             0
           ],
-          "goles": [],
+          "goles": [
+            {
+              "minuto": 2,
+              "jugador": "MARIO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 3,
+              "jugador": "DARÍO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 4,
+              "jugador": "ÁLVARO MORERA HERRERA",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 16,
+              "jugador": "DARÍO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 22,
+              "jugador": "ÁLVARO MORERA HERRERA",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 23,
+              "jugador": "MARIO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 23,
+              "jugador": "ARITZ CRESPO GARCÍA-TERESA",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 30,
+              "jugador": "LUCAS DURÁN VILLEGAS",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 34,
+              "jugador": "DARÍO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 37,
+              "jugador": "ALVARO SANZ SERRANO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 40,
+              "jugador": "DARÍO VEGAS MOURO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 44,
+              "jugador": "JAVIER ROBREDO MARTÍN-PALANCO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 45,
+              "jugador": "LEO ABAD PULIDO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 46,
+              "jugador": "LUCAS GARCÍA DONADO",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 48,
+              "jugador": "OMAR CARLOS GONZÁLEZ QADADEH",
+              "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            }
+          ],
           "tarjetas": []
         },
         {
@@ -9543,14 +9664,14 @@
           "nombre": "Club Futbol Sala Femenino San Fernando B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003259_escudo_sanfer_web.jpg",
-          "pj": 9,
+          "pj": 10,
           "g": 7,
-          "e": 0,
+          "e": 1,
           "p": 2,
-          "gf": 35,
-          "gc": 22,
+          "gf": 37,
+          "gc": 24,
           "dg": 13,
-          "pts": 21
+          "pts": 22
         },
         {
           "pos": 4,
@@ -9573,14 +9694,14 @@
           "nombre": "Leganes F.S. Masdeporte B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155551_Captura_de_pantalla_2026_06_01_113319.png",
-          "pj": 9,
+          "pj": 10,
           "g": 5,
-          "e": 2,
+          "e": 3,
           "p": 2,
-          "gf": 28,
-          "gc": 21,
+          "gf": 30,
+          "gc": 23,
           "dg": 7,
-          "pts": 17
+          "pts": 18
         },
         {
           "pos": 6,
@@ -10067,14 +10188,14 @@
           "nombre": "Pinar de San Jose-Alcorcon B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
-          "pj": 8,
+          "pj": 9,
           "g": 4,
-          "e": 1,
+          "e": 2,
           "p": 3,
-          "gf": 20,
-          "gc": 16,
+          "gf": 22,
+          "gc": 18,
           "dg": 4,
-          "pts": 13
+          "pts": 14
         },
         {
           "pos": 8,
@@ -10112,14 +10233,14 @@
           "nombre": "Oroquieta-Espinillo B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002362_escudo2_3.jpg",
-          "pj": 8,
+          "pj": 9,
           "g": 3,
-          "e": 0,
+          "e": 1,
           "p": 5,
-          "gf": 10,
-          "gc": 19,
+          "gf": 12,
+          "gc": 21,
           "dg": -9,
-          "pts": 9
+          "pts": 10
         },
         {
           "pos": 11,
@@ -10224,13 +10345,13 @@
           "nombre": "Colegio Abaco (FS) B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
-          "pj": 8,
+          "pj": 9,
           "g": 6,
           "e": 0,
-          "p": 2,
-          "gf": 33,
-          "gc": 19,
-          "dg": 14,
+          "p": 3,
+          "gf": 34,
+          "gc": 22,
+          "dg": 12,
           "pts": 18
         },
         {
@@ -10269,14 +10390,14 @@
           "nombre": "Butarque Futsal-Hellotickets.Es",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269347_butarque_futsal.png",
-          "pj": 8,
-          "g": 4,
+          "pj": 9,
+          "g": 5,
           "e": 0,
           "p": 4,
-          "gf": 29,
-          "gc": 31,
-          "dg": -2,
-          "pts": 12
+          "gf": 32,
+          "gc": 32,
+          "dg": 0,
+          "pts": 15
         },
         {
           "pos": 7,

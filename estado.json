@@ -34,18 +34,18 @@
     },
     {
      "dg": 13,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000003259_escudo_sanfer_web.jpg",
      "g": 7,
-     "gc": 22,
-     "gf": 35,
+     "gc": 24,
+     "gf": 37,
      "id": "17148711",
      "nombre": "Club Futbol Sala Femenino San Fernando B",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 3,
-     "pts": 21
+     "pts": 22
     },
     {
      "dg": 18,
@@ -64,18 +64,18 @@
     },
     {
      "dg": 7,
-     "e": 2,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155551_Captura_de_pantalla_2026_06_01_113319.png",
      "g": 5,
-     "gc": 21,
-     "gf": 28,
+     "gc": 23,
+     "gf": 30,
      "id": "18405554",
      "nombre": "Leganes F.S. Masdeporte B",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 5,
-     "pts": 17
+     "pts": 18
     },
     {
      "dg": 16,
@@ -556,18 +556,18 @@
     },
     {
      "dg": 4,
-     "e": 1,
+     "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012191063_Escudo_pinar_24_25.png",
      "g": 4,
-     "gc": 16,
-     "gf": 20,
+     "gc": 18,
+     "gf": 22,
      "id": "18637528",
      "nombre": "Pinar de San Jose-Alcorcon B",
      "nuestro": false,
      "p": 3,
-     "pj": 8,
+     "pj": 9,
      "pos": 7,
-     "pts": 13
+     "pts": 14
     },
     {
      "dg": 1,
@@ -601,18 +601,18 @@
     },
     {
      "dg": -9,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000002362_escudo2_3.jpg",
      "g": 3,
-     "gc": 19,
-     "gf": 10,
+     "gc": 21,
+     "gf": 12,
      "id": "27296547",
      "nombre": "Oroquieta-Espinillo B",
      "nuestro": false,
      "p": 5,
-     "pj": 8,
+     "pj": 9,
      "pos": 10,
-     "pts": 9
+     "pts": 10
     },
     {
      "dg": -21,
@@ -1173,17 +1173,17 @@
      "pts": 24
     },
     {
-     "dg": 14,
+     "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270033_abaco.png",
      "g": 6,
-     "gc": 19,
-     "gf": 33,
+     "gc": 22,
+     "gf": 34,
      "id": "27509906",
      "nombre": "Colegio Abaco (FS) B",
      "nuestro": false,
-     "p": 2,
-     "pj": 8,
+     "p": 3,
+     "pj": 9,
      "pos": 3,
      "pts": 18
     },
@@ -1218,19 +1218,19 @@
      "pts": 15
     },
     {
-     "dg": -2,
+     "dg": 0,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269347_butarque_futsal.png",
-     "g": 4,
-     "gc": 31,
-     "gf": 29,
+     "g": 5,
+     "gc": 32,
+     "gf": 32,
      "id": "27737683",
      "nombre": "Butarque Futsal-Hellotickets.Es",
      "nuestro": false,
      "p": 4,
-     "pj": 8,
+     "pj": 9,
      "pos": 6,
-     "pts": 12
+     "pts": 15
     },
     {
      "dg": -5,
@@ -10370,6 +10370,128 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "MARIO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 2,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "DARÍO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 3,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "ÁLVARO MORERA HERRERA",
+     "lado": "local",
+     "minuto": 4,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "DARÍO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 16,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "ÁLVARO MORERA HERRERA",
+     "lado": "local",
+     "minuto": 22,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "MARIO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "ARITZ CRESPO GARCÍA-TERESA",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "LUCAS DURÁN VILLEGAS",
+     "lado": "local",
+     "minuto": 30,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "DARÍO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "ALVARO SANZ SERRANO",
+     "lado": "local",
+     "minuto": 37,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "DARÍO VEGAS MOURO",
+     "lado": "local",
+     "minuto": 40,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "JAVIER ROBREDO MARTÍN-PALANCO",
+     "lado": "local",
+     "minuto": 44,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "LEO ABAD PULIDO",
+     "lado": "local",
+     "minuto": 45,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "LUCAS GARCÍA DONADO",
+     "lado": "local",
+     "minuto": 46,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "CDE SPORT LATINA - EM ALUCHE FS",
+     "jugador": "OMAR CARLOS GONZÁLEZ QADADEH",
+     "lado": "local",
+     "minuto": 48,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Benjamín 1ª Fase FS Grupo 4",
    "hora": "15:00",
    "jornada": 9,
@@ -10385,6 +10507,7 @@
     15,
     0
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas",
    "visitante": [
     "26731723",
