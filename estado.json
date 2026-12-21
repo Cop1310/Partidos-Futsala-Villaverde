@@ -1299,12 +1299,12 @@
   "https://www.elbalondemadrid.es/competicion/26750019/grupo/28118560/jornadas": {
    "filas": [
     {
-     "dg": 86,
+     "dg": 75,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
      "g": 9,
      "gc": 9,
-     "gf": 95,
+     "gf": 84,
      "id": "17145797",
      "nombre": "Alcorcon F.S. A",
      "nuestro": false,
@@ -1374,21 +1374,6 @@
      "pts": 14
     },
     {
-     "dg": -23,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
-     "g": 3,
-     "gc": 55,
-     "gf": 32,
-     "id": "24706419",
-     "nombre": "Club Arganda Futsal B",
-     "nuestro": false,
-     "p": 6,
-     "pj": 9,
-     "pos": 6,
-     "pts": 9
-    },
-    {
      "dg": -13,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
@@ -1397,6 +1382,21 @@
      "gf": 39,
      "id": "18377870",
      "nombre": "F.S. Diagonal",
+     "nuestro": false,
+     "p": 6,
+     "pj": 9,
+     "pos": 6,
+     "pts": 9
+    },
+    {
+     "dg": -23,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155564_AF_Escudo_OK.png",
+     "g": 3,
+     "gc": 55,
+     "gf": 32,
+     "id": "24706419",
+     "nombre": "Club Arganda Futsal B",
      "nuestro": false,
      "p": 6,
      "pj": 9,
@@ -1434,11 +1434,11 @@
      "pts": 4
     },
     {
-     "dg": -84,
+     "dg": -73,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 1,
-     "gc": 97,
+     "gc": 86,
      "gf": 13,
      "id": "26731723",
      "nombre": "Futsala Villaverde",
@@ -7006,6 +7006,48 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000013822_escudo_alcorcon.jpeg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png",
    "fecha": "2026-12-20",
+   "goles": [
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "MARIO CONEJO NAVAS",
+     "lado": "local",
+     "minuto": 4,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "ALEJANDRO MUÑOZ LEÓN",
+     "lado": "local",
+     "minuto": 21,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "ALEJANDRO MUÑOZ LEÓN",
+     "lado": "local",
+     "minuto": 28,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "DAVID TURRION RAMOS",
+     "lado": "local",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "GONZALO ORTIZ PEÑA",
+     "lado": "visitante",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera División Autonómica Juvenil FS Grupo Único",
    "hora": "17:15",
    "jornada": 13,
@@ -7017,7 +7059,33 @@
     2,
     6
    ],
-   "resultado": null,
+   "resultado": [
+    4,
+    1
+   ],
+   "tarjetas": [
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "JOSE ANGEL REGATERO MARTINEZ",
+     "lado": "local",
+     "minuto": 28,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.D. ALCORCON F.S. 'B'",
+     "jugador": "RAUL CONDE ALONSO",
+     "lado": "local",
+     "minuto": 35,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "FUTSALA VILLAVERDE 'A'",
+     "jugador": "MOAD ABABOU IDIR",
+     "lado": "visitante",
+     "minuto": 38,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26749998/grupo/26814437/jornadas",
    "visitante": [
     "18586496",
