@@ -1314,12 +1314,12 @@
      "pts": 27
     },
     {
-     "dg": 35,
+     "dg": 30,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg",
      "g": 7,
      "gc": 23,
-     "gf": 58,
+     "gf": 53,
      "id": "24800380",
      "nombre": "Sport Latina-Em Aluche FS",
      "nuestro": false,
@@ -1434,11 +1434,11 @@
      "pts": 4
     },
     {
-     "dg": -73,
+     "dg": -68,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 1,
-     "gc": 86,
+     "gc": 81,
      "gf": 13,
      "id": "26731723",
      "nombre": "Futsala Villaverde",
@@ -10767,7 +10767,7 @@
     10
    ],
    "resultado": [
-    15,
+    10,
     0
    ],
    "tarjetas": [],
