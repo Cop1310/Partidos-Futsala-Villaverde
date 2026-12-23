@@ -756,6 +756,21 @@
      "pts": 18
     },
     {
+     "dg": 5,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
+     "g": 5,
+     "gc": 48,
+     "gf": 53,
+     "id": "17210062",
+     "nombre": "Futsal Pinto-Grupo Egido",
+     "nuestro": false,
+     "p": 4,
+     "pj": 11,
+     "pos": 6,
+     "pts": 17
+    },
+    {
      "dg": -10,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265590_brunete.png",
@@ -767,7 +782,7 @@
      "nuestro": false,
      "p": 6,
      "pj": 12,
-     "pos": 6,
+     "pos": 7,
      "pts": 16
     },
     {
@@ -782,23 +797,8 @@
      "nuestro": false,
      "p": 7,
      "pj": 12,
-     "pos": 7,
-     "pts": 15
-    },
-    {
-     "dg": -1,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
-     "g": 4,
-     "gc": 47,
-     "gf": 46,
-     "id": "17210062",
-     "nombre": "Futsal Pinto-Grupo Egido",
-     "nuestro": false,
-     "p": 4,
-     "pj": 10,
      "pos": 8,
-     "pts": 14
+     "pts": 15
     },
     {
      "dg": -4,
@@ -831,17 +831,17 @@
      "pts": 13
     },
     {
-     "dg": -12,
+     "dg": -18,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 3,
-     "gc": 58,
-     "gf": 46,
+     "gc": 65,
+     "gf": 47,
      "id": "18456762",
      "nombre": "Futsala Villaverde B",
      "nuestro": true,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 11,
      "pts": 11
     },

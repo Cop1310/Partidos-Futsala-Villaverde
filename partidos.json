@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22 14:03",
+  "generado": "2026-12-23 13:47",
   "desde": "2026-12-26",
   "hasta": "2026-12-27",
   "texto": "",
@@ -9783,6 +9783,21 @@
         },
         {
           "pos": 6,
+          "id": "17210062",
+          "nombre": "Futsal Pinto-Grupo Egido",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
+          "pj": 11,
+          "g": 5,
+          "e": 2,
+          "p": 4,
+          "gf": 53,
+          "gc": 48,
+          "dg": 5,
+          "pts": 17
+        },
+        {
+          "pos": 7,
           "id": "18583719",
           "nombre": "Escuela Deportiva Brunete",
           "nuestro": false,
@@ -9797,7 +9812,7 @@
           "pts": 16
         },
         {
-          "pos": 7,
+          "pos": 8,
           "id": "18952209",
           "nombre": "Colme Futsal",
           "nuestro": false,
@@ -9810,21 +9825,6 @@
           "gc": 51,
           "dg": -10,
           "pts": 15
-        },
-        {
-          "pos": 8,
-          "id": "17210062",
-          "nombre": "Futsal Pinto-Grupo Egido",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014265540_futsal_pinto.png",
-          "pj": 10,
-          "g": 4,
-          "e": 2,
-          "p": 4,
-          "gf": 46,
-          "gc": 47,
-          "dg": -1,
-          "pts": 14
         },
         {
           "pos": 9,
@@ -9862,13 +9862,13 @@
           "nombre": "Futsala Villaverde B",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
-          "pj": 11,
+          "pj": 12,
           "g": 3,
           "e": 2,
-          "p": 6,
-          "gf": 46,
-          "gc": 58,
-          "dg": -12,
+          "p": 7,
+          "gf": 47,
+          "gc": 65,
+          "dg": -18,
           "pts": 11
         },
         {
