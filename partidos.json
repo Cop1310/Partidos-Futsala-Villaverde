@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24 13:53",
+  "generado": "2026-12-25 13:44",
   "desde": "2026-12-26",
   "hasta": "2026-12-27",
   "texto": "",
@@ -5116,84 +5116,84 @@
           ],
           "goles": [
             {
-              "minuto": 39,
-              "jugador": "JAIRO JOSE PORTAS RUBIO",
               "equipo": "FUTSALA VILLAVERDE 'B'",
+              "jugador": "JAIRO JOSE PORTAS RUBIO",
+              "lado": "local",
+              "minuto": 39,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 12,
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "jugador": "BORJA JIMENEZ BLANCA",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "lado": "visitante",
+              "minuto": 12,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 18,
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "jugador": "ALEX CORTES BARBASTE",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "lado": "visitante",
+              "minuto": 18,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "jugador": "JESUS GONZALEZ GARCIA",
+              "lado": "visitante",
               "minuto": 19,
-              "jugador": "JESUS GONZALEZ GARCIA",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 23,
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "jugador": "SAUL QUILES GOMEZ",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "lado": "visitante",
+              "minuto": 23,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 26,
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "jugador": "ALBERTO AGUILAR RUBIO",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "lado": "visitante",
+              "minuto": 26,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 39,
+              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
               "jugador": "JESUS GONZALEZ GARCIA",
-              "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "lado": "visitante",
+              "minuto": 39,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 39,
-              "jugador": "UNAI PACHECO DIAZ",
               "equipo": "FUTSAL PINTO - GRUPO EGIDO",
+              "jugador": "UNAI PACHECO DIAZ",
+              "lado": "visitante",
+              "minuto": 39,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 15,
-              "jugador": "MIGUEL GOMEZ RUIZ",
               "equipo": "FUTSALA VILLAVERDE 'B'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "jugador": "MIGUEL GOMEZ RUIZ",
+              "lado": "local",
+              "minuto": 15,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 8,
-              "jugador": "UNAI PACHECO DIAZ",
               "equipo": "FUTSAL PINTO - GRUPO EGIDO",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "UNAI PACHECO DIAZ",
+              "lado": "visitante",
+              "minuto": 8,
+              "tipo": "amarilla"
             }
           ]
         },
