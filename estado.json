@@ -1359,12 +1359,12 @@
      "pts": 19
     },
     {
-     "dg": 9,
+     "dg": 3,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014269425_FS_M_STOLES_ESCUDOS_1.png",
      "g": 4,
      "gc": 40,
-     "gf": 49,
+     "gf": 43,
      "id": "17149558",
      "nombre": "Mrb F.S. Mostoles-Ciudad de Mostoles B",
      "nuestro": false,
@@ -1372,21 +1372,6 @@
      "pj": 9,
      "pos": 5,
      "pts": 14
-    },
-    {
-     "dg": -13,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
-     "g": 3,
-     "gc": 52,
-     "gf": 39,
-     "id": "18377870",
-     "nombre": "F.S. Diagonal",
-     "nuestro": false,
-     "p": 6,
-     "pj": 9,
-     "pos": 6,
-     "pts": 9
     },
     {
      "dg": -23,
@@ -1397,6 +1382,21 @@
      "gf": 32,
      "id": "24706419",
      "nombre": "Club Arganda Futsal B",
+     "nuestro": false,
+     "p": 6,
+     "pj": 9,
+     "pos": 6,
+     "pts": 9
+    },
+    {
+     "dg": -13,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012155817_Diagonalfondo_blanco2.png",
+     "g": 3,
+     "gc": 52,
+     "gf": 39,
+     "id": "18377870",
+     "nombre": "F.S. Diagonal",
      "nuestro": false,
      "p": 6,
      "pj": 9,
@@ -1434,11 +1434,11 @@
      "pts": 4
     },
     {
-     "dg": -68,
+     "dg": -62,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014270047_futbolsala_villaverde.png",
      "g": 1,
-     "gc": 81,
+     "gc": 75,
      "gf": 13,
      "id": "26731723",
      "nombre": "Futsala Villaverde",
