@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28 15:57",
+  "generado": "2026-12-29 15:06",
   "desde": "2027-01-02",
   "hasta": "2027-01-03",
   "texto": "",
@@ -90,7 +90,7 @@
     },
     {
       "sabado": "2027-01-09",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 09/01/2027*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 14_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(6º)* *_Futsala Villaverde A_* - *(14º)* Dosa\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 10/01/2027*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 10_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde B_* - *(3º)* Sport Latina-Em Aluche FS\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Tercera División FS Grupo 3\n📌 _Jornada 14_\n📍 Pabellón: Col. Artica\n⚽ *(15º)* Sporting las Aguilas de Madrid-Parisat A - *(9º)* *_Futsala Villaverde A_*\n\n🏆 Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 13_\n📍 Pabellón: Fuenlabrada - P.M. el Trigal\n⚽ *(5º)* Fuenlabrada Futbol Sala A - *(11º)* *_Futsala Villaverde B_*\n\n🏆 Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: Torrejon de Ardoz - Pab. Jorge Garbajosa\n⚽ *(10º)* Torrejon Sala Five Play- Dominos Pizza - *(2º)* *_Futsala Villaverde_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 09/01/2027*\n━━━━━━━━━━━━━━━━\n\n⏰ *18:30h* - Primera División Autonómica Juvenil FS Grupo Único\n📌 _Jornada 14_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(6º)* *_Futsala Villaverde A_* - *(14º)* Dosa\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 10/01/2027*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Primera Juvenil FS Grupo 5\n📌 _Jornada 10_\n📍 Pabellón: P.M. Plata y Castañar\n⚽ *(4º)* *_Futsala Villaverde B_* - *(3º)* Sport Latina-Em Aluche FS\n\n⏰ *13:30h* - Primera División Autonómica Femenino FS Grupo Único\n📌 _Jornada 11_\n📍 Pabellón: Torrejon de Ardoz - Pab. Jorge Garbajosa\n⚽ *(10º)* Torrejon Sala Five Play- Dominos Pizza - *(2º)* *_Futsala Villaverde_*\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Tercera División FS Grupo 3\n📌 _Jornada 14_\n📍 Pabellón: Col. Artica\n⚽ *(15º)* Sporting las Aguilas de Madrid-Parisat A - *(9º)* *_Futsala Villaverde A_*\n\n🏆 Primera División Autonómica Aficionado FS Grupo 1\n📌 _Jornada 13_\n📍 Pabellón: Fuenlabrada - P.M. el Trigal\n⚽ *(5º)* Fuenlabrada Futbol Sala A - *(11º)* *_Futsala Villaverde B_*",
       "resultados": ""
     },
     {
@@ -8737,6 +8737,15 @@
           "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011928988_Escudo_Nuevo_Aluche_FS___Azul_y_Coral.jpg"
         },
         {
+          "fecha": "2027-01-10",
+          "grupo": "Primera División Autonómica Femenino FS Grupo Único",
+          "jornada": 11,
+          "local": "Torrejon Sala Five Play- Dominos Pizza",
+          "visitante": "Futsala Villaverde",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155442_escudo_torrejon_FIVE_PLAY_sala.jpg",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
+        },
+        {
           "fecha": "2027-01-09",
           "grupo": "Tercera División FS Grupo 3",
           "jornada": 14,
@@ -8752,15 +8761,6 @@
           "local": "Fuenlabrada Futbol Sala A",
           "visitante": "Futsala Villaverde B",
           "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155770_3f6870fa_7e7b_452d_aad4_a8297489831d.png",
-          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
-        },
-        {
-          "fecha": "2027-01-09",
-          "grupo": "Primera División Autonómica Femenino FS Grupo Único",
-          "jornada": 11,
-          "local": "Torrejon Sala Five Play- Dominos Pizza",
-          "visitante": "Futsala Villaverde",
-          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012155442_escudo_torrejon_FIVE_PLAY_sala.jpg",
           "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014270047_futbolsala_villaverde.png"
         }
       ]
